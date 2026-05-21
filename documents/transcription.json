@@ -1,0 +1,5872 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.0,
+      "text": "Tantor Audio A Division of Recorded Books presents Miracles We Have Seen",
+      "speaker": null,
+      "confidence": -0.36610244449816254
+    },
+    {
+      "start": 12.0,
+      "end": 16.2,
+      "text": "America's leading physicians share stories they can't forget.",
+      "speaker": null,
+      "confidence": -0.36610244449816254
+    },
+    {
+      "start": 16.2,
+      "end": 24.84,
+      "text": "Edited by Harley-Rotpart, MD, narrated by Stephen Arthur and Angela Brazil.",
+      "speaker": null,
+      "confidence": -0.36610244449816254
+    },
+    {
+      "start": 24.84,
+      "end": 29.92,
+      "text": "As soon as man does not take his existence for granted, but beholds it as something",
+      "speaker": null,
+      "confidence": -0.36610244449816254
+    },
+    {
+      "start": 29.92,
+      "end": 34.28,
+      "text": "unfathomably mysterious thought begins.",
+      "speaker": null,
+      "confidence": -0.2776901472860308
+    },
+    {
+      "start": 34.28,
+      "end": 41.2,
+      "text": "Dr. Albert Schweitzer, 1875 to 1965.",
+      "speaker": null,
+      "confidence": -0.2776901472860308
+    },
+    {
+      "start": 41.2,
+      "end": 48.040000000000006,
+      "text": "Introduction Physicians hold a privileged place in their patience lives, sharing",
+      "speaker": null,
+      "confidence": -0.2776901472860308
+    },
+    {
+      "start": 48.040000000000006,
+      "end": 51.88,
+      "text": "times of great joy and times of great sorrow.",
+      "speaker": null,
+      "confidence": -0.2776901472860308
+    },
+    {
+      "start": 51.88,
+      "end": 55.760000000000005,
+      "text": "To earn this special role, we prepare for many years.",
+      "speaker": null,
+      "confidence": -0.2776901472860308
+    },
+    {
+      "start": 55.76,
+      "end": 61.519999999999996,
+      "text": "In college we study the basic sciences, biology, chemistry, physics and others.",
+      "speaker": null,
+      "confidence": -0.23253155993176744
+    },
+    {
+      "start": 61.519999999999996,
+      "end": 68.0,
+      "text": "We move on to medical school for the clinically relevant sciences, including anatomy, biochemistry,",
+      "speaker": null,
+      "confidence": -0.23253155993176744
+    },
+    {
+      "start": 68.0,
+      "end": 72.6,
+      "text": "pathology, physiology, microbiology and more.",
+      "speaker": null,
+      "confidence": -0.23253155993176744
+    },
+    {
+      "start": 72.6,
+      "end": 77.52,
+      "text": "Outside the lecture halls and labs, we shadow senior physicians on clinical rotations",
+      "speaker": null,
+      "confidence": -0.23253155993176744
+    },
+    {
+      "start": 77.52,
+      "end": 79.88,
+      "text": "through all the medical specialties.",
+      "speaker": null,
+      "confidence": -0.23253155993176744
+    },
+    {
+      "start": 79.88,
+      "end": 87.39999999999999,
+      "text": "Internal medicine, surgery, pediatrics, obstetrics, gynecology, psychiatry, family medicine,",
+      "speaker": null,
+      "confidence": -0.2249466289173473
+    },
+    {
+      "start": 87.39999999999999,
+      "end": 88.64,
+      "text": "neurology.",
+      "speaker": null,
+      "confidence": -0.2249466289173473
+    },
+    {
+      "start": 88.64,
+      "end": 90.92,
+      "text": "But we're still not finished.",
+      "speaker": null,
+      "confidence": -0.2249466289173473
+    },
+    {
+      "start": 90.92,
+      "end": 95.88,
+      "text": "After choosing a field for our careers, we undertake a grueling apprenticeship called",
+      "speaker": null,
+      "confidence": -0.2249466289173473
+    },
+    {
+      "start": 95.88,
+      "end": 100.47999999999999,
+      "text": "internship and residency that lasts several years.",
+      "speaker": null,
+      "confidence": -0.2249466289173473
+    },
+    {
+      "start": 100.47999999999999,
+      "end": 105.91999999999999,
+      "text": "And we often follow that with further subspecialty training in a fellowship.",
+      "speaker": null,
+      "confidence": -0.2249466289173473
+    },
+    {
+      "start": 105.92,
+      "end": 110.84,
+      "text": "For all those years of learning and training, digesting thousands of textbook pages and",
+      "speaker": null,
+      "confidence": -0.17574848525825587
+    },
+    {
+      "start": 110.84,
+      "end": 116.0,
+      "text": "medical journal articles, listening to hundreds of lectures and encountering countless real",
+      "speaker": null,
+      "confidence": -0.17574848525825587
+    },
+    {
+      "start": 116.0,
+      "end": 121.76,
+      "text": "patients with real diseases and injuries, it would be reasonable to assume doctors understand",
+      "speaker": null,
+      "confidence": -0.17574848525825587
+    },
+    {
+      "start": 121.76,
+      "end": 126.84,
+      "text": "just about everything there is to understand about the workings of the human body.",
+      "speaker": null,
+      "confidence": -0.17574848525825587
+    },
+    {
+      "start": 126.84,
+      "end": 132.4,
+      "text": "Yet, in the daily practice of medicine, physicians are often surprised.",
+      "speaker": null,
+      "confidence": -0.17574848525825587
+    },
+    {
+      "start": 132.4,
+      "end": 137.76000000000002,
+      "text": "Two patients with the same diagnosis each have nuances that distinguish them.",
+      "speaker": null,
+      "confidence": -0.2519700527191162
+    },
+    {
+      "start": 137.76000000000002,
+      "end": 143.64000000000001,
+      "text": "Illnesses that are usually predictable take unexpected twists and turns.",
+      "speaker": null,
+      "confidence": -0.2519700527191162
+    },
+    {
+      "start": 143.64000000000001,
+      "end": 146.84,
+      "text": "Treatments have unanticipated consequences.",
+      "speaker": null,
+      "confidence": -0.2519700527191162
+    },
+    {
+      "start": 146.84,
+      "end": 152.16,
+      "text": "Patients and families amazes with seemingly impossible inner fortitude and resilience in the",
+      "speaker": null,
+      "confidence": -0.2519700527191162
+    },
+    {
+      "start": 152.16,
+      "end": 155.04000000000002,
+      "text": "face of tragedy and grief.",
+      "speaker": null,
+      "confidence": -0.2519700527191162
+    },
+    {
+      "start": 155.04000000000002,
+      "end": 161.32,
+      "text": "Physicians are accustomed to expect the unexpected and we are usually well prepared to respond.",
+      "speaker": null,
+      "confidence": -0.2519700527191162
+    },
+    {
+      "start": 162.4,
+      "end": 167.64000000000001,
+      "text": "But occasionally, in the course of caring for our patients, we encounter events that truly",
+      "speaker": null,
+      "confidence": -0.18178447087605795
+    },
+    {
+      "start": 167.64000000000001,
+      "end": 174.04000000000002,
+      "text": "stun us, unforgettable occurrences that defy all of our predictions and expectations, far",
+      "speaker": null,
+      "confidence": -0.18178447087605795
+    },
+    {
+      "start": 174.04000000000002,
+      "end": 178.72,
+      "text": "exceeding the wide birth we are trained to allow for surprise.",
+      "speaker": null,
+      "confidence": -0.18178447087605795
+    },
+    {
+      "start": 178.72,
+      "end": 183.96,
+      "text": "These are events for which there is no clear medical or psychological explanation, or",
+      "speaker": null,
+      "confidence": -0.18178447087605795
+    },
+    {
+      "start": 183.96,
+      "end": 188.72,
+      "text": "if there is, the explanation itself is extraordinary.",
+      "speaker": null,
+      "confidence": -0.18178447087605795
+    },
+    {
+      "start": 188.72,
+      "end": 193.12,
+      "text": "In these occur, we are rarely alone in our awe.",
+      "speaker": null,
+      "confidence": -0.1879324515660604
+    },
+    {
+      "start": 193.12,
+      "end": 198.64,
+      "text": "Medicine is a collaborative endeavor, so during these truly confounding and mysterious episodes,",
+      "speaker": null,
+      "confidence": -0.1879324515660604
+    },
+    {
+      "start": 198.64,
+      "end": 203.8,
+      "text": "we see advice and consultation from colleagues, specialists, and mentors.",
+      "speaker": null,
+      "confidence": -0.1879324515660604
+    },
+    {
+      "start": 203.8,
+      "end": 208.68,
+      "text": "And when they, too, are at a loss to explain what we are seeing, the experience often",
+      "speaker": null,
+      "confidence": -0.1879324515660604
+    },
+    {
+      "start": 208.68,
+      "end": 212.4,
+      "text": "deeply impacts everyone involved.",
+      "speaker": null,
+      "confidence": -0.1879324515660604
+    },
+    {
+      "start": 212.4,
+      "end": 217.52,
+      "text": "This book tells the stories of medical miracles in the words of leading doctors who witnessed",
+      "speaker": null,
+      "confidence": -0.1879324515660604
+    },
+    {
+      "start": 217.56,
+      "end": 221.36,
+      "text": "them, physicians at the top of their fields.",
+      "speaker": null,
+      "confidence": -0.2357733560645062
+    },
+    {
+      "start": 221.36,
+      "end": 228.08,
+      "text": "Contributors to this book include pediatricians, internists, surgeons, family medicine specialists,",
+      "speaker": null,
+      "confidence": -0.2357733560645062
+    },
+    {
+      "start": 228.08,
+      "end": 235.24,
+      "text": "emergency medicine physicians, obstetricians, psychiatrists, and subspecialists in a wide variety",
+      "speaker": null,
+      "confidence": -0.2357733560645062
+    },
+    {
+      "start": 235.24,
+      "end": 236.88,
+      "text": "of fields.",
+      "speaker": null,
+      "confidence": -0.2357733560645062
+    },
+    {
+      "start": 236.88,
+      "end": 242.84,
+      "text": "They include leaders in the bedside care of individual patients, as well as in global healthcare,",
+      "speaker": null,
+      "confidence": -0.2357733560645062
+    },
+    {
+      "start": 242.84,
+      "end": 245.76000000000002,
+      "text": "where entire populations are affected.",
+      "speaker": null,
+      "confidence": -0.2357733560645062
+    },
+    {
+      "start": 245.76,
+      "end": 252.04,
+      "text": "Among our essayists are dozens of preeminent educators, including deans and department heads,",
+      "speaker": null,
+      "confidence": -0.17733894599663033
+    },
+    {
+      "start": 252.04,
+      "end": 256.64,
+      "text": "on the faculties of the top university medical schools in the country.",
+      "speaker": null,
+      "confidence": -0.17733894599663033
+    },
+    {
+      "start": 256.64,
+      "end": 262.68,
+      "text": "All of our essayists also care for patients, spanning the broad clinical spectrum from community",
+      "speaker": null,
+      "confidence": -0.17733894599663033
+    },
+    {
+      "start": 262.68,
+      "end": 268.08,
+      "text": "practitioners to highly specialized experts at major medical centers.",
+      "speaker": null,
+      "confidence": -0.17733894599663033
+    },
+    {
+      "start": 268.08,
+      "end": 273.8,
+      "text": "The common thread among us is that we have borne witness to unexplainable, unforgettable,",
+      "speaker": null,
+      "confidence": -0.17733894599663033
+    },
+    {
+      "start": 273.8,
+      "end": 279.48,
+      "text": "and profoundly unexpected events, medical miracles in our patients.",
+      "speaker": null,
+      "confidence": -0.20573600855740634
+    },
+    {
+      "start": 279.48,
+      "end": 285.32,
+      "text": "These are not miracles resulting solely from heroic or high-tech medical interventions,",
+      "speaker": null,
+      "confidence": -0.20573600855740634
+    },
+    {
+      "start": 285.32,
+      "end": 289.68,
+      "text": "situations for which we have a good explanation for the outcome, thoughtful, caring, and",
+      "speaker": null,
+      "confidence": -0.20573600855740634
+    },
+    {
+      "start": 289.68,
+      "end": 294.76,
+      "text": "talented medical personnel applying state-of-the-art technology to save lives.",
+      "speaker": null,
+      "confidence": -0.20573600855740634
+    },
+    {
+      "start": 294.76,
+      "end": 299.64,
+      "text": "Rather, the stories in this book are of patients whose outcomes amazed, their doctors",
+      "speaker": null,
+      "confidence": -0.20573600855740634
+    },
+    {
+      "start": 299.68,
+      "end": 305.15999999999997,
+      "text": "and nurses, perhaps despite their heroic efforts, because of the seeming impossibility",
+      "speaker": null,
+      "confidence": -0.20683877061053021
+    },
+    {
+      "start": 305.15999999999997,
+      "end": 307.91999999999996,
+      "text": "of the events that took place.",
+      "speaker": null,
+      "confidence": -0.20683877061053021
+    },
+    {
+      "start": 307.91999999999996,
+      "end": 314.59999999999997,
+      "text": "The story's recounts spectacular serendipities, impossible cures, breathtaking resuscitations,",
+      "speaker": null,
+      "confidence": -0.20683877061053021
+    },
+    {
+      "start": 314.59999999999997,
+      "end": 319.96,
+      "text": "extraordinary awakenings, and recovery from unimaginable disasters.",
+      "speaker": null,
+      "confidence": -0.20683877061053021
+    },
+    {
+      "start": 319.96,
+      "end": 325.32,
+      "text": "Still other essays tell a physician's experiences in which the miracle was more emotional",
+      "speaker": null,
+      "confidence": -0.20683877061053021
+    },
+    {
+      "start": 325.4,
+      "end": 329.56,
+      "text": "than physical, yet also left a lasting imprint.",
+      "speaker": null,
+      "confidence": -0.19055732679955753
+    },
+    {
+      "start": 329.56,
+      "end": 335.56,
+      "text": "Doctors sharing in gut-wrenching decisions made by patients and families, and then in the resulting",
+      "speaker": null,
+      "confidence": -0.19055732679955753
+    },
+    {
+      "start": 335.56,
+      "end": 338.71999999999997,
+      "text": "joy or heartbreak.",
+      "speaker": null,
+      "confidence": -0.19055732679955753
+    },
+    {
+      "start": 338.71999999999997,
+      "end": 343.96,
+      "text": "Discovering a silver lining of forgiveness or resilience, a child's wisdom or a family's",
+      "speaker": null,
+      "confidence": -0.19055732679955753
+    },
+    {
+      "start": 343.96,
+      "end": 350.48,
+      "text": "generosity of spirit evoked salvation and triumph in the face of sadness and tragedy.",
+      "speaker": null,
+      "confidence": -0.19055732679955753
+    },
+    {
+      "start": 350.48,
+      "end": 355.40000000000003,
+      "text": "For the course of a career, these emotionally stunning events occur more frequently than, for",
+      "speaker": null,
+      "confidence": -0.18577816611842105
+    },
+    {
+      "start": 355.40000000000003,
+      "end": 361.32,
+      "text": "example, a patient coming back to life, or recovering from a terminal disease after all hope",
+      "speaker": null,
+      "confidence": -0.18577816611842105
+    },
+    {
+      "start": 361.32,
+      "end": 367.76,
+      "text": "it been lost, yet they are no less inspirational, no less miraculous to those witnessing",
+      "speaker": null,
+      "confidence": -0.18577816611842105
+    },
+    {
+      "start": 367.76,
+      "end": 368.76,
+      "text": "them.",
+      "speaker": null,
+      "confidence": -0.18577816611842105
+    },
+    {
+      "start": 368.76,
+      "end": 374.56,
+      "text": "As my colleague and friend Dr. Kevin Calico commented, it's those essays that truly illustrate",
+      "speaker": null,
+      "confidence": -0.18577816611842105
+    },
+    {
+      "start": 374.56,
+      "end": 378.36,
+      "text": "the difference between curing and healing.",
+      "speaker": null,
+      "confidence": -0.18577816611842105
+    },
+    {
+      "start": 378.36,
+      "end": 383.68,
+      "text": "The first medical miracle I witnessed was as a pediatrics resident in training.",
+      "speaker": null,
+      "confidence": -0.18850073447594276
+    },
+    {
+      "start": 383.68,
+      "end": 388.68,
+      "text": "Two young brothers, ages 3 and 7, were brought into the emergency room, and then the intensive",
+      "speaker": null,
+      "confidence": -0.18850073447594276
+    },
+    {
+      "start": 388.68,
+      "end": 391.8,
+      "text": "care unit after near-drounding episodes.",
+      "speaker": null,
+      "confidence": -0.18850073447594276
+    },
+    {
+      "start": 391.8,
+      "end": 397.32,
+      "text": "The recovery of one of the brothers was so unlikely, so astounding that I was forever imprinted",
+      "speaker": null,
+      "confidence": -0.18850073447594276
+    },
+    {
+      "start": 397.32,
+      "end": 399.28000000000003,
+      "text": "by the experience.",
+      "speaker": null,
+      "confidence": -0.18850073447594276
+    },
+    {
+      "start": 399.28000000000003,
+      "end": 405.52000000000004,
+      "text": "This was not the last miracle I would see in my 30-plus years as a pediatric specialist.",
+      "speaker": null,
+      "confidence": -0.18850073447594276
+    },
+    {
+      "start": 405.52,
+      "end": 409.64,
+      "text": "Many of my colleagues would agree that, despite being at the forefront of medicine and",
+      "speaker": null,
+      "confidence": -0.14623753229777017
+    },
+    {
+      "start": 409.64,
+      "end": 415.4,
+      "text": "science, what we don't understand often exceeds what we do understand.",
+      "speaker": null,
+      "confidence": -0.14623753229777017
+    },
+    {
+      "start": 415.4,
+      "end": 420.64,
+      "text": "And even when we think we understand, we are frequently proven wrong.",
+      "speaker": null,
+      "confidence": -0.14623753229777017
+    },
+    {
+      "start": 420.64,
+      "end": 426.44,
+      "text": "The word miracle is often used in religious contexts, and while faith and prayer certainly",
+      "speaker": null,
+      "confidence": -0.14623753229777017
+    },
+    {
+      "start": 426.44,
+      "end": 431.56,
+      "text": "play an important role in many of our patients' lives, as well as in some of the vignettes",
+      "speaker": null,
+      "confidence": -0.14623753229777017
+    },
+    {
+      "start": 431.56,
+      "end": 435.2,
+      "text": "in this compilation, this is not a book about religion.",
+      "speaker": null,
+      "confidence": -0.14623753229777017
+    },
+    {
+      "start": 435.24,
+      "end": 439.92,
+      "text": "I will leave it to the listener to determine what, if any, role those factors play in the",
+      "speaker": null,
+      "confidence": -0.1861084208768957
+    },
+    {
+      "start": 439.92,
+      "end": 442.24,
+      "text": "outcome of these stories.",
+      "speaker": null,
+      "confidence": -0.1861084208768957
+    },
+    {
+      "start": 442.24,
+      "end": 447.44,
+      "text": "Rather, this is a book about optimism and inspiration, and the realization that what we",
+      "speaker": null,
+      "confidence": -0.1861084208768957
+    },
+    {
+      "start": 447.44,
+      "end": 453.4,
+      "text": "don't know or don't understand isn't necessarily cause for fear, and can even be reason",
+      "speaker": null,
+      "confidence": -0.1861084208768957
+    },
+    {
+      "start": 453.4,
+      "end": 455.4,
+      "text": "for hope.",
+      "speaker": null,
+      "confidence": -0.1861084208768957
+    },
+    {
+      "start": 455.4,
+      "end": 459.76,
+      "text": "The experience of inviting physicians to contribute essays to this collection has",
+      "speaker": null,
+      "confidence": -0.1861084208768957
+    },
+    {
+      "start": 459.76,
+      "end": 463.44,
+      "text": "in and of itself been enlightening for me.",
+      "speaker": null,
+      "confidence": -0.1861084208768957
+    },
+    {
+      "start": 463.44,
+      "end": 468.4,
+      "text": "There have been three general categories of responses, all very thoughtful in their own",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 468.4,
+      "end": 469.4,
+      "text": "way.",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 469.4,
+      "end": 474.68,
+      "text": "Some colleagues knew right away that they hadn't had miraculous experiences, and politely",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 474.68,
+      "end": 476.6,
+      "text": "thanked me for asking.",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 476.6,
+      "end": 481.24,
+      "text": "A second group said, nothing comes to mind right away, but I'll keep thinking on it and",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 481.24,
+      "end": 483.2,
+      "text": "try to come up with something.",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 483.2,
+      "end": 488.76,
+      "text": "With only a few exceptions, those physicians didn't have a belated epiphany despite pondering",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 488.76,
+      "end": 489.76,
+      "text": "it.",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 489.76,
+      "end": 493.04,
+      "text": "The third group of responses was most exciting for me.",
+      "speaker": null,
+      "confidence": -0.17620534411931443
+    },
+    {
+      "start": 493.04,
+      "end": 497.84000000000003,
+      "text": "These colleagues immediately replied with, oh my goodness, I have an amazing story I've",
+      "speaker": null,
+      "confidence": -0.1697542642809681
+    },
+    {
+      "start": 497.84000000000003,
+      "end": 500.88,
+      "text": "been waiting for the chance to tell.",
+      "speaker": null,
+      "confidence": -0.1697542642809681
+    },
+    {
+      "start": 500.88,
+      "end": 506.12,
+      "text": "Not all of us are fortunate enough to encounter unexplained, unexpected, deeply moving",
+      "speaker": null,
+      "confidence": -0.1697542642809681
+    },
+    {
+      "start": 506.12,
+      "end": 508.84000000000003,
+      "text": "and mysterious moments in medicine.",
+      "speaker": null,
+      "confidence": -0.1697542642809681
+    },
+    {
+      "start": 508.84000000000003,
+      "end": 514.4,
+      "text": "But when a medical miracle, physical, emotional, or both, does occur in a physician's",
+      "speaker": null,
+      "confidence": -0.1697542642809681
+    },
+    {
+      "start": 514.4,
+      "end": 520.6800000000001,
+      "text": "career, it's unforgettable in the forefront of our minds and ripe for telling.",
+      "speaker": null,
+      "confidence": -0.1697542642809681
+    },
+    {
+      "start": 520.68,
+      "end": 525.2399999999999,
+      "text": "In the telling of the inspirational stories that fill this book, we learn as much about",
+      "speaker": null,
+      "confidence": -0.20724740320322466
+    },
+    {
+      "start": 525.2399999999999,
+      "end": 528.28,
+      "text": "the physicians as about their patients.",
+      "speaker": null,
+      "confidence": -0.20724740320322466
+    },
+    {
+      "start": 528.28,
+      "end": 533.8,
+      "text": "My editor at HCI Books, Christine Belarus, said it beautifully.",
+      "speaker": null,
+      "confidence": -0.20724740320322466
+    },
+    {
+      "start": 533.8,
+      "end": 538.92,
+      "text": "Emerging through all of the moving personal testimonials from physicians in this collection",
+      "speaker": null,
+      "confidence": -0.20724740320322466
+    },
+    {
+      "start": 538.92,
+      "end": 543.1999999999999,
+      "text": "is a compelling glimpse into the lives and souls of doctors.",
+      "speaker": null,
+      "confidence": -0.20724740320322466
+    },
+    {
+      "start": 543.1999999999999,
+      "end": 548.4399999999999,
+      "text": "Their compassion, humanity, and determined devotion to their patients and their patients'",
+      "speaker": null,
+      "confidence": -0.20724740320322466
+    },
+    {
+      "start": 548.4399999999999,
+      "end": 550.3199999999999,
+      "text": "families.",
+      "speaker": null,
+      "confidence": -0.20724740320322466
+    },
+    {
+      "start": 550.32,
+      "end": 555.6800000000001,
+      "text": "The other striking observation for me regarding the essays is how many of the events occurred",
+      "speaker": null,
+      "confidence": -0.1806285277656887
+    },
+    {
+      "start": 555.6800000000001,
+      "end": 562.12,
+      "text": "decades earlier, often in the early stages of a physician's training or practice.",
+      "speaker": null,
+      "confidence": -0.1806285277656887
+    },
+    {
+      "start": 562.12,
+      "end": 567.36,
+      "text": "This is another testament to the powerful impact these experiences have on those witnessing",
+      "speaker": null,
+      "confidence": -0.1806285277656887
+    },
+    {
+      "start": 567.36,
+      "end": 568.36,
+      "text": "them.",
+      "speaker": null,
+      "confidence": -0.1806285277656887
+    },
+    {
+      "start": 568.36,
+      "end": 573.2,
+      "text": "unforgettable, still affecting physicians' personal and professional lives.",
+      "speaker": null,
+      "confidence": -0.1806285277656887
+    },
+    {
+      "start": 573.2,
+      "end": 579.1600000000001,
+      "text": "In these decades-old cases, the essayist physician often recalls the concomitant",
+      "speaker": null,
+      "confidence": -0.1806285277656887
+    },
+    {
+      "start": 579.16,
+      "end": 585.12,
+      "text": "astonished reactions of his or her senior and supervising physicians, expressed on rounds",
+      "speaker": null,
+      "confidence": -0.18094328548131364
+    },
+    {
+      "start": 585.12,
+      "end": 587.52,
+      "text": "and in case conferences.",
+      "speaker": null,
+      "confidence": -0.18094328548131364
+    },
+    {
+      "start": 587.52,
+      "end": 592.7199999999999,
+      "text": "It was the astonishment of the senior physicians, highly trained, specialist, and experienced",
+      "speaker": null,
+      "confidence": -0.18094328548131364
+    },
+    {
+      "start": 592.7199999999999,
+      "end": 598.48,
+      "text": "mentors, as much as the amazement felt by the young physicians that kept those memories alive",
+      "speaker": null,
+      "confidence": -0.18094328548131364
+    },
+    {
+      "start": 598.48,
+      "end": 600.1999999999999,
+      "text": "all these years.",
+      "speaker": null,
+      "confidence": -0.18094328548131364
+    },
+    {
+      "start": 600.1999999999999,
+      "end": 605.24,
+      "text": "In many cases, physicians describing events occurring years ago noted that those early",
+      "speaker": null,
+      "confidence": -0.18094328548131364
+    },
+    {
+      "start": 605.24,
+      "end": 611.44,
+      "text": "memories served to give them hope, as they encountered new, seemingly hopeless cases in subsequent",
+      "speaker": null,
+      "confidence": -0.23677652935649074
+    },
+    {
+      "start": 611.44,
+      "end": 612.92,
+      "text": "years.",
+      "speaker": null,
+      "confidence": -0.23677652935649074
+    },
+    {
+      "start": 612.92,
+      "end": 616.88,
+      "text": "Some contributors wrote that the miracle experience actually directed them in their choice",
+      "speaker": null,
+      "confidence": -0.23677652935649074
+    },
+    {
+      "start": 616.88,
+      "end": 621.6800000000001,
+      "text": "of specialty, and his influence much of their professional decision-making throughout their",
+      "speaker": null,
+      "confidence": -0.23677652935649074
+    },
+    {
+      "start": 621.6800000000001,
+      "end": 623.16,
+      "text": "careers.",
+      "speaker": null,
+      "confidence": -0.23677652935649074
+    },
+    {
+      "start": 623.16,
+      "end": 628.08,
+      "text": "Others draw on those miraculous moments at times when they themselves feel helpless in the",
+      "speaker": null,
+      "confidence": -0.23677652935649074
+    },
+    {
+      "start": 628.08,
+      "end": 630.6800000000001,
+      "text": "face of adversity and tragedy.",
+      "speaker": null,
+      "confidence": -0.23677652935649074
+    },
+    {
+      "start": 630.68,
+      "end": 632.56,
+      "text": "An awful stuff.",
+      "speaker": null,
+      "confidence": -0.2250715629341676
+    },
+    {
+      "start": 632.56,
+      "end": 637.52,
+      "text": "Another unexpected and quite magical outgrowth of this project has been the reconnections",
+      "speaker": null,
+      "confidence": -0.2250715629341676
+    },
+    {
+      "start": 637.52,
+      "end": 642.7199999999999,
+      "text": "that some of the physician essayists have now made with the patients and patients' families",
+      "speaker": null,
+      "confidence": -0.2250715629341676
+    },
+    {
+      "start": 642.7199999999999,
+      "end": 646.3599999999999,
+      "text": "with whom they shared the miracle years earlier.",
+      "speaker": null,
+      "confidence": -0.2250715629341676
+    },
+    {
+      "start": 646.3599999999999,
+      "end": 650.5999999999999,
+      "text": "Either in the course of tracking down the individuals for permission to tell their story,",
+      "speaker": null,
+      "confidence": -0.2250715629341676
+    },
+    {
+      "start": 650.5999999999999,
+      "end": 655.4799999999999,
+      "text": "or simply reaching out to learn what has become of them, writing these essays has renewed",
+      "speaker": null,
+      "confidence": -0.2250715629341676
+    },
+    {
+      "start": 655.4799999999999,
+      "end": 657.24,
+      "text": "old bonds.",
+      "speaker": null,
+      "confidence": -0.2250715629341676
+    },
+    {
+      "start": 657.24,
+      "end": 662.6800000000001,
+      "text": "These reconnections have been moving and gratifying for everyone involved, including me,",
+      "speaker": null,
+      "confidence": -0.22149947254928118
+    },
+    {
+      "start": 662.6800000000001,
+      "end": 666.24,
+      "text": "when I've been privileged to be included in the conversation.",
+      "speaker": null,
+      "confidence": -0.22149947254928118
+    },
+    {
+      "start": 666.24,
+      "end": 671.36,
+      "text": "Finally, three, especially note-worthy responses to my invitation to submit an essay",
+      "speaker": null,
+      "confidence": -0.22149947254928118
+    },
+    {
+      "start": 671.36,
+      "end": 674.64,
+      "text": "deserve special mention.",
+      "speaker": null,
+      "confidence": -0.22149947254928118
+    },
+    {
+      "start": 674.64,
+      "end": 678.6,
+      "text": "Several colleagues responded by saying that their memories of patients whose outcomes were",
+      "speaker": null,
+      "confidence": -0.22149947254928118
+    },
+    {
+      "start": 678.6,
+      "end": 685.6800000000001,
+      "text": "unexpectedly bad are more vivid and haunting than those with miraculously good outcomes.",
+      "speaker": null,
+      "confidence": -0.22149947254928118
+    },
+    {
+      "start": 685.6800000000001,
+      "end": 687.04,
+      "text": "That is only natural.",
+      "speaker": null,
+      "confidence": -0.22149947254928118
+    },
+    {
+      "start": 687.04,
+      "end": 692.92,
+      "text": "We all relive and replay the horrible stories, asking ourselves, what went wrong, and what",
+      "speaker": null,
+      "confidence": -0.21185937881469727
+    },
+    {
+      "start": 692.92,
+      "end": 695.12,
+      "text": "more could I have done.",
+      "speaker": null,
+      "confidence": -0.21185937881469727
+    },
+    {
+      "start": 695.12,
+      "end": 700.28,
+      "text": "We must accept the inevitability of bad things occasionally happening to our patients,",
+      "speaker": null,
+      "confidence": -0.21185937881469727
+    },
+    {
+      "start": 700.28,
+      "end": 705.4399999999999,
+      "text": "over which we have no more control than we do over misdefyingly good outcomes, like some",
+      "speaker": null,
+      "confidence": -0.21185937881469727
+    },
+    {
+      "start": 705.4399999999999,
+      "end": 708.04,
+      "text": "of those described in this book.",
+      "speaker": null,
+      "confidence": -0.21185937881469727
+    },
+    {
+      "start": 708.04,
+      "end": 713.8399999999999,
+      "text": "And among other essays herein, particularly those in the silver linings chapter, a mix",
+      "speaker": null,
+      "confidence": -0.21185937881469727
+    },
+    {
+      "start": 713.84,
+      "end": 717.96,
+      "text": "of good and bad can occur with potent outcomes.",
+      "speaker": null,
+      "confidence": -0.1941875730242048
+    },
+    {
+      "start": 717.96,
+      "end": 722.36,
+      "text": "Over the course of our careers, we can only hope that the positive results outweigh the",
+      "speaker": null,
+      "confidence": -0.1941875730242048
+    },
+    {
+      "start": 722.36,
+      "end": 727.5600000000001,
+      "text": "negative, sustaining us in the good works we hope to accomplish.",
+      "speaker": null,
+      "confidence": -0.1941875730242048
+    },
+    {
+      "start": 727.5600000000001,
+      "end": 732.84,
+      "text": "Two essay contributors asked me to caution readers that patients' dependence on miracles",
+      "speaker": null,
+      "confidence": -0.1941875730242048
+    },
+    {
+      "start": 732.84,
+      "end": 734.6,
+      "text": "can be detrimental.",
+      "speaker": null,
+      "confidence": -0.1941875730242048
+    },
+    {
+      "start": 734.6,
+      "end": 740.2800000000001,
+      "text": "While retaining hope in seemingly hopeless situations is emotionally and sometimes even physically",
+      "speaker": null,
+      "confidence": -0.1941875730242048
+    },
+    {
+      "start": 740.2800000000001,
+      "end": 743.8000000000001,
+      "text": "healing, hope alone will not cure disease.",
+      "speaker": null,
+      "confidence": -0.1941875730242048
+    },
+    {
+      "start": 744.28,
+      "end": 749.4799999999999,
+      "text": "When proven medical treatments are available and beneficial, but declined in favor of waiting",
+      "speaker": null,
+      "confidence": -0.20682400348139743
+    },
+    {
+      "start": 749.4799999999999,
+      "end": 753.68,
+      "text": "for a miracle, the patient will likely be disappointed.",
+      "speaker": null,
+      "confidence": -0.20682400348139743
+    },
+    {
+      "start": 753.68,
+      "end": 758.52,
+      "text": "The takeaway message from the essays in this book cannot be to rely solely on a bolt of",
+      "speaker": null,
+      "confidence": -0.20682400348139743
+    },
+    {
+      "start": 758.52,
+      "end": 760.52,
+      "text": "lightning from above.",
+      "speaker": null,
+      "confidence": -0.20682400348139743
+    },
+    {
+      "start": 760.52,
+      "end": 765.16,
+      "text": "I received no essays for this collection of miraculous outcomes describing patients who",
+      "speaker": null,
+      "confidence": -0.20682400348139743
+    },
+    {
+      "start": 765.16,
+      "end": 768.52,
+      "text": "refused proven medical therapy.",
+      "speaker": null,
+      "confidence": -0.20682400348139743
+    },
+    {
+      "start": 768.52,
+      "end": 773.3199999999999,
+      "text": "My grandfather used to tell a joke about the saintly but in poverage old man, who prayed",
+      "speaker": null,
+      "confidence": -0.20682400348139743
+    },
+    {
+      "start": 773.36,
+      "end": 779.84,
+      "text": "and prayed and prayed to win the lottery so he could live a better life in his last years.",
+      "speaker": null,
+      "confidence": -0.19463636257030345
+    },
+    {
+      "start": 779.84,
+      "end": 784.84,
+      "text": "After years of having his prayers unfil filled, he finally threw up his hands and asked,",
+      "speaker": null,
+      "confidence": -0.19463636257030345
+    },
+    {
+      "start": 784.84,
+      "end": 789.84,
+      "text": "Dear Lord, I have been a good servant for many years doing good for others while sacrificing",
+      "speaker": null,
+      "confidence": -0.19463636257030345
+    },
+    {
+      "start": 789.84,
+      "end": 791.48,
+      "text": "my own needs.",
+      "speaker": null,
+      "confidence": -0.19463636257030345
+    },
+    {
+      "start": 791.48,
+      "end": 794.9200000000001,
+      "text": "Why haven't you granted my wish to win the lottery?",
+      "speaker": null,
+      "confidence": -0.19463636257030345
+    },
+    {
+      "start": 794.9200000000001,
+      "end": 801.5600000000001,
+      "text": "In a booming voice from heaven, the response came, my son, you have to buy a ticket.",
+      "speaker": null,
+      "confidence": -0.19463636257030345
+    },
+    {
+      "start": 801.56,
+      "end": 807.4799999999999,
+      "text": "Hoping for the best possible outcome and a time of medical crisis is natural and uplifting,",
+      "speaker": null,
+      "confidence": -0.22890510181389231
+    },
+    {
+      "start": 807.4799999999999,
+      "end": 809.04,
+      "text": "but you have to buy a ticket.",
+      "speaker": null,
+      "confidence": -0.22890510181389231
+    },
+    {
+      "start": 809.04,
+      "end": 813.4399999999999,
+      "text": "If established and effective therapies are available, don't ignore them while waiting",
+      "speaker": null,
+      "confidence": -0.22890510181389231
+    },
+    {
+      "start": 813.4399999999999,
+      "end": 815.3199999999999,
+      "text": "for a miracle.",
+      "speaker": null,
+      "confidence": -0.22890510181389231
+    },
+    {
+      "start": 815.3199999999999,
+      "end": 820.76,
+      "text": "And in the third notable response to my invitation, two colleagues expressed nearly identical",
+      "speaker": null,
+      "confidence": -0.22890510181389231
+    },
+    {
+      "start": 820.76,
+      "end": 823.8,
+      "text": "sentiments, quoted here with their permission.",
+      "speaker": null,
+      "confidence": -0.22890510181389231
+    },
+    {
+      "start": 823.8,
+      "end": 830.0,
+      "text": "Although neither had a singularly miraculous patient experience to relate, Nathan Rabinovich,",
+      "speaker": null,
+      "confidence": -0.22890510181389231
+    },
+    {
+      "start": 830.0,
+      "end": 835.4,
+      "text": "MD, Professor of Pediatrics at the University of Colorado School of Medicine, said,",
+      "speaker": null,
+      "confidence": -0.28704156227482175
+    },
+    {
+      "start": 835.4,
+      "end": 840.92,
+      "text": "doing what we do is doctors and seeing all that can go wrong, I've come to appreciate that",
+      "speaker": null,
+      "confidence": -0.28704156227482175
+    },
+    {
+      "start": 840.92,
+      "end": 844.28,
+      "text": "every healthy day is a miracle.",
+      "speaker": null,
+      "confidence": -0.28704156227482175
+    },
+    {
+      "start": 844.28,
+      "end": 849.24,
+      "text": "And Alan Jabowski, Professor of Medicine at Wild Cornell Medicine, answered,",
+      "speaker": null,
+      "confidence": -0.28704156227482175
+    },
+    {
+      "start": 849.24,
+      "end": 855.32,
+      "text": "The longer I live, the more convinced I am that every breath, every heartbeat, and yes,",
+      "speaker": null,
+      "confidence": -0.28704156227482175
+    },
+    {
+      "start": 855.32,
+      "end": 859.8,
+      "text": "even every bowel movement is itself a miracle.",
+      "speaker": null,
+      "confidence": -0.28704156227482175
+    },
+    {
+      "start": 859.8,
+      "end": 864.4,
+      "text": "We spend so much of our professional lives as doctors dealing with what is wrong in our",
+      "speaker": null,
+      "confidence": -0.32832916923191235
+    },
+    {
+      "start": 864.4,
+      "end": 870.0,
+      "text": "patients and ourselves that I fear we have become enneored to appreciating all that goes",
+      "speaker": null,
+      "confidence": -0.32832916923191235
+    },
+    {
+      "start": 870.0,
+      "end": 873.4,
+      "text": "right, a men to both of them.",
+      "speaker": null,
+      "confidence": -0.32832916923191235
+    },
+    {
+      "start": 873.4,
+      "end": 878.4399999999999,
+      "text": "Thank you for giving audience to the stories we've been waiting to tell about the miracles",
+      "speaker": null,
+      "confidence": -0.32832916923191235
+    },
+    {
+      "start": 878.4399999999999,
+      "end": 881.5999999999999,
+      "text": "we've been so fortunate to see.",
+      "speaker": null,
+      "confidence": -0.32832916923191235
+    },
+    {
+      "start": 881.5999999999999,
+      "end": 886.0,
+      "text": "Harley A. Rote Bart, MD",
+      "speaker": null,
+      "confidence": -0.32832916923191235
+    },
+    {
+      "start": 886.04,
+      "end": 890.32,
+      "text": "One, Spectacular Serendipity",
+      "speaker": null,
+      "confidence": -0.23902005415696365
+    },
+    {
+      "start": 890.32,
+      "end": 895.76,
+      "text": "When an inconceivable event takes place, sometimes it's hard to know if the event itself",
+      "speaker": null,
+      "confidence": -0.23902005415696365
+    },
+    {
+      "start": 895.76,
+      "end": 901.08,
+      "text": "is miraculous or if the timing of the event is the true miracle.",
+      "speaker": null,
+      "confidence": -0.23902005415696365
+    },
+    {
+      "start": 901.08,
+      "end": 906.36,
+      "text": "Did the red sea miraculously split or were the ancient Hebrew's miraculously added",
+      "speaker": null,
+      "confidence": -0.23902005415696365
+    },
+    {
+      "start": 906.36,
+      "end": 911.2,
+      "text": "sure precisely when a naturally occurring phenomenon began?",
+      "speaker": null,
+      "confidence": -0.23902005415696365
+    },
+    {
+      "start": 911.24,
+      "end": 916.0,
+      "text": "The essays in this chapter describe extraordinary medical outcomes that could only have",
+      "speaker": null,
+      "confidence": -0.2678464777329389
+    },
+    {
+      "start": 916.0,
+      "end": 920.48,
+      "text": "occurred exactly when and where they did.",
+      "speaker": null,
+      "confidence": -0.2678464777329389
+    },
+    {
+      "start": 920.48,
+      "end": 923.5600000000001,
+      "text": "Data of event 1988",
+      "speaker": null,
+      "confidence": -0.2678464777329389
+    },
+    {
+      "start": 923.5600000000001,
+      "end": 929.5200000000001,
+      "text": "Father Carl's miraculous timing, Dale S. Adler, MD",
+      "speaker": null,
+      "confidence": -0.2678464777329389
+    },
+    {
+      "start": 929.5200000000001,
+      "end": 933.6400000000001,
+      "text": "It was a Saturday afternoon at an urban academic medical center.",
+      "speaker": null,
+      "confidence": -0.2678464777329389
+    },
+    {
+      "start": 933.6400000000001,
+      "end": 940.0200000000001,
+      "text": "I'm a cardiologist and was on call for the coronary care unit, CCU, the intensive",
+      "speaker": null,
+      "confidence": -0.2678464777329389
+    },
+    {
+      "start": 940.06,
+      "end": 946.34,
+      "text": "care unit for heart patients and the cardiac catheterization laboratory commonly known as the",
+      "speaker": null,
+      "confidence": -0.19731009347098213
+    },
+    {
+      "start": 946.34,
+      "end": 952.14,
+      "text": "cath lab where we do die studies to evaluate the blood vessels of the heart.",
+      "speaker": null,
+      "confidence": -0.19731009347098213
+    },
+    {
+      "start": 952.14,
+      "end": 957.8199999999999,
+      "text": "As beautiful a day as it was outside, I knew I was not likely to enjoy much of the blue sky",
+      "speaker": null,
+      "confidence": -0.19731009347098213
+    },
+    {
+      "start": 957.8199999999999,
+      "end": 959.3,
+      "text": "and sunshine.",
+      "speaker": null,
+      "confidence": -0.19731009347098213
+    },
+    {
+      "start": 959.3,
+      "end": 963.9399999999999,
+      "text": "I had just finished an emergent case in the cath lab and I was happy for the nurses and",
+      "speaker": null,
+      "confidence": -0.19731009347098213
+    },
+    {
+      "start": 963.9399999999999,
+      "end": 968.26,
+      "text": "technician there who were hurriedly putting away equipment and making their computer",
+      "speaker": null,
+      "confidence": -0.19731009347098213
+    },
+    {
+      "start": 968.3,
+      "end": 969.26,
+      "text": "entries.",
+      "speaker": null,
+      "confidence": -0.1534701195832725
+    },
+    {
+      "start": 969.26,
+      "end": 974.18,
+      "text": "They might still be able to enjoy the waning hours of sunlight with their families.",
+      "speaker": null,
+      "confidence": -0.1534701195832725
+    },
+    {
+      "start": 974.18,
+      "end": 978.86,
+      "text": "I let them know that all seemed quiet and they should try to get out of the hospital.",
+      "speaker": null,
+      "confidence": -0.1534701195832725
+    },
+    {
+      "start": 978.86,
+      "end": 984.02,
+      "text": "I was waiting for an elevator on the second floor that housed both the cath lab and the",
+      "speaker": null,
+      "confidence": -0.1534701195832725
+    },
+    {
+      "start": 984.02,
+      "end": 988.86,
+      "text": "CCU on my way upstairs to see a hospitalized patient.",
+      "speaker": null,
+      "confidence": -0.1534701195832725
+    },
+    {
+      "start": 988.86,
+      "end": 993.98,
+      "text": "I intended to return to the CCU later to finish rounding on the patients I had admitted",
+      "speaker": null,
+      "confidence": -0.1534701195832725
+    },
+    {
+      "start": 993.98,
+      "end": 996.42,
+      "text": "there earlier that day.",
+      "speaker": null,
+      "confidence": -0.1534701195832725
+    },
+    {
+      "start": 996.42,
+      "end": 1002.38,
+      "text": "The elevator doors opened and to my utter astonishment and great to smell a body rolled",
+      "speaker": null,
+      "confidence": -0.3285345476727153
+    },
+    {
+      "start": 1002.38,
+      "end": 1004.78,
+      "text": "forward over the threshold.",
+      "speaker": null,
+      "confidence": -0.3285345476727153
+    },
+    {
+      "start": 1004.78,
+      "end": 1010.9799999999999,
+      "text": "Grey hair over weight black suit entirely unconscious based on the role.",
+      "speaker": null,
+      "confidence": -0.3285345476727153
+    },
+    {
+      "start": 1010.9799999999999,
+      "end": 1016.74,
+      "text": "I turned them over face up others who were also waiting for the elevator helped me.",
+      "speaker": null,
+      "confidence": -0.3285345476727153
+    },
+    {
+      "start": 1016.74,
+      "end": 1023.78,
+      "text": "Priest's collar, polseless, sweaty, clammy, drenched in fact, cold, pale.",
+      "speaker": null,
+      "confidence": -0.3285345476727153
+    },
+    {
+      "start": 1023.78,
+      "end": 1029.62,
+      "text": "We started CPR, Cardio pulmonary resuscitation and someone notified the hospital operator",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1029.62,
+      "end": 1034.1399999999999,
+      "text": "to broadcast a call mobilizing the emergency response team.",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1034.1399999999999,
+      "end": 1036.26,
+      "text": "But we didn't wait for them to arrive.",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1036.26,
+      "end": 1041.3799999999999,
+      "text": "We dragged the lifeless body while still doing CPR toward the cath lab.",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1041.3799999999999,
+      "end": 1044.8999999999999,
+      "text": "More help arrived with a gurney and defibrillator machine.",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1044.8999999999999,
+      "end": 1049.02,
+      "text": "The paddles for shocking the heart back to life that you see on all those hospital TV",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1049.02,
+      "end": 1050.34,
+      "text": "shows.",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1050.34,
+      "end": 1052.34,
+      "text": "Quick check of his heart rhythm.",
+      "speaker": null,
+      "confidence": -0.24111482075282506
+    },
+    {
+      "start": 1052.34,
+      "end": 1056.1799999999998,
+      "text": "Sign ventricular fibrillation, the most ominous heart pattern.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1056.1799999999998,
+      "end": 1058.86,
+      "text": "His heart was doing virtually nothing.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1058.86,
+      "end": 1060.22,
+      "text": "Shocked him with the paddles.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1060.22,
+      "end": 1061.22,
+      "text": "No help.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1061.22,
+      "end": 1065.26,
+      "text": "Quick lift onto the gurney and we rolled him into the cath lab.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1065.26,
+      "end": 1070.06,
+      "text": "Fortunately the cath lab nurses and technician had heard the call for the emergency response",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1070.06,
+      "end": 1072.6599999999999,
+      "text": "team and had not left the hospital.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1072.6599999999999,
+      "end": 1074.1,
+      "text": "They were at the ready.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1074.1,
+      "end": 1077.86,
+      "text": "Like a well-trained orchestra, everyone did their job.",
+      "speaker": null,
+      "confidence": -0.2274639303034002
+    },
+    {
+      "start": 1077.8999999999999,
+      "end": 1083.1,
+      "text": "We learned that our patient was father Carl, a popular 70-year-old priest whose church",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1083.1,
+      "end": 1087.2199999999998,
+      "text": "and followers were about a 30-minute drive from the hospital.",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1087.2199999999998,
+      "end": 1092.1399999999999,
+      "text": "Father Carl had been due to flee visiting his hospitalized parishioners, offering prayers",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1092.1399999999999,
+      "end": 1093.4599999999998,
+      "text": "of healing.",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1093.4599999999998,
+      "end": 1095.34,
+      "text": "We knew none of his medical history.",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1095.34,
+      "end": 1099.26,
+      "text": "We had no idea how long he had been pitched up against the elevator door.",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1099.26,
+      "end": 1104.86,
+      "text": "We didn't know on which floor he had entered the elevator nor why it stopped on our cardiac",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1104.86,
+      "end": 1105.6999999999998,
+      "text": "floor.",
+      "speaker": null,
+      "confidence": -0.18606582309888756
+    },
+    {
+      "start": 1105.7,
+      "end": 1111.98,
+      "text": "We only knew he was cold and clammy and pulseless when he rolled forward from the elevator.",
+      "speaker": null,
+      "confidence": -0.1453509481329667
+    },
+    {
+      "start": 1111.98,
+      "end": 1117.94,
+      "text": "His pupils were fixed and dilated, a very bad sign of impending death and or brain damage.",
+      "speaker": null,
+      "confidence": -0.1453509481329667
+    },
+    {
+      "start": 1117.94,
+      "end": 1122.54,
+      "text": "This was in an era long before we knew about cooling to protect the brain.",
+      "speaker": null,
+      "confidence": -0.1453509481329667
+    },
+    {
+      "start": 1122.54,
+      "end": 1128.3,
+      "text": "With ongoing CPR, we performed a catheterization procedure to find the cause of his cardiac",
+      "speaker": null,
+      "confidence": -0.1453509481329667
+    },
+    {
+      "start": 1128.3,
+      "end": 1131.14,
+      "text": "arrest in hopes of reversing it.",
+      "speaker": null,
+      "confidence": -0.1453509481329667
+    },
+    {
+      "start": 1131.14,
+      "end": 1136.7,
+      "text": "The procedure involves inserting a catheter tube into a large vein that runs directly to the",
+      "speaker": null,
+      "confidence": -0.19138078689575194
+    },
+    {
+      "start": 1136.7,
+      "end": 1137.7,
+      "text": "heart.",
+      "speaker": null,
+      "confidence": -0.19138078689575194
+    },
+    {
+      "start": 1137.7,
+      "end": 1142.38,
+      "text": "Die is then injected into the arteries of the heart to find the problem.",
+      "speaker": null,
+      "confidence": -0.19138078689575194
+    },
+    {
+      "start": 1142.38,
+      "end": 1146.94,
+      "text": "The large main artery on the front of the heart was occluded by a clot.",
+      "speaker": null,
+      "confidence": -0.19138078689575194
+    },
+    {
+      "start": 1146.94,
+      "end": 1149.74,
+      "text": "That was the cause of his heart attack.",
+      "speaker": null,
+      "confidence": -0.19138078689575194
+    },
+    {
+      "start": 1149.74,
+      "end": 1155.46,
+      "text": "That main artery is colloquially known as the Widowmaker because when it's blocked,",
+      "speaker": null,
+      "confidence": -0.19138078689575194
+    },
+    {
+      "start": 1155.46,
+      "end": 1157.18,
+      "text": "there's big trouble.",
+      "speaker": null,
+      "confidence": -0.19138078689575194
+    },
+    {
+      "start": 1157.18,
+      "end": 1162.22,
+      "text": "While visualizing the catheterization procedure on the video monitor, I was able to reach",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1162.22,
+      "end": 1167.6200000000001,
+      "text": "his blocked artery with the catheter and slide a wire and then a balloon across the soft",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1167.6200000000001,
+      "end": 1168.78,
+      "text": "clot.",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1168.78,
+      "end": 1173.3400000000001,
+      "text": "I dilated the balloon to open up the artery and then deflated it.",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1173.3400000000001,
+      "end": 1175.9,
+      "text": "Blood flow in the vessel was restored.",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1175.9,
+      "end": 1180.8600000000001,
+      "text": "This was at a time before stent devices which these days are left and the opened arteries",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1180.8600000000001,
+      "end": 1185.5,
+      "text": "to keep them open, but the flow through his artery continued to look strong after the",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1185.5,
+      "end": 1187.1000000000001,
+      "text": "balloon procedure.",
+      "speaker": null,
+      "confidence": -0.16742488085213353
+    },
+    {
+      "start": 1187.1,
+      "end": 1189.4199999999998,
+      "text": "He was still without a heartbeat.",
+      "speaker": null,
+      "confidence": -0.18619307032171287
+    },
+    {
+      "start": 1189.4199999999998,
+      "end": 1194.02,
+      "text": "Another shock with the paddles now to a heart-getting adequate blood flow was followed",
+      "speaker": null,
+      "confidence": -0.18619307032171287
+    },
+    {
+      "start": 1194.02,
+      "end": 1199.6999999999998,
+      "text": "by a return of a more normal heart rhythm and then a week but definite pulse.",
+      "speaker": null,
+      "confidence": -0.18619307032171287
+    },
+    {
+      "start": 1199.6999999999998,
+      "end": 1204.34,
+      "text": "We boosted his blood pressure with another type of device, this one inserted into his",
+      "speaker": null,
+      "confidence": -0.18619307032171287
+    },
+    {
+      "start": 1204.34,
+      "end": 1210.3,
+      "text": "aorta, the main artery leaving the heart and with multiple medications.",
+      "speaker": null,
+      "confidence": -0.18619307032171287
+    },
+    {
+      "start": 1210.3,
+      "end": 1215.2199999999998,
+      "text": "I was told that people were in the waiting area wanting to know about father carols conditioned.",
+      "speaker": null,
+      "confidence": -0.18619307032171287
+    },
+    {
+      "start": 1215.26,
+      "end": 1220.98,
+      "text": "I arrived there, my scrubs soaked with father carols blood and sweat, some of my own sweat",
+      "speaker": null,
+      "confidence": -0.16312370981488908
+    },
+    {
+      "start": 1220.98,
+      "end": 1222.8600000000001,
+      "text": "I presume as well.",
+      "speaker": null,
+      "confidence": -0.16312370981488908
+    },
+    {
+      "start": 1222.8600000000001,
+      "end": 1228.5,
+      "text": "I was greeted by a sea of black and white, a room full of priests and nuns every seat",
+      "speaker": null,
+      "confidence": -0.16312370981488908
+    },
+    {
+      "start": 1228.5,
+      "end": 1229.5,
+      "text": "taken.",
+      "speaker": null,
+      "confidence": -0.16312370981488908
+    },
+    {
+      "start": 1229.5,
+      "end": 1234.22,
+      "text": "They had heard about their beloved father carol and had come to see him and to pray.",
+      "speaker": null,
+      "confidence": -0.16312370981488908
+    },
+    {
+      "start": 1234.22,
+      "end": 1236.98,
+      "text": "They all stood up as I arrived.",
+      "speaker": null,
+      "confidence": -0.16312370981488908
+    },
+    {
+      "start": 1236.98,
+      "end": 1242.3,
+      "text": "I told them that the good news was that father carol was alive at the moment and in our",
+      "speaker": null,
+      "confidence": -0.16312370981488908
+    },
+    {
+      "start": 1242.3,
+      "end": 1245.46,
+      "text": "CCU with a heartbeat and a blood pressure.",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1245.46,
+      "end": 1250.3,
+      "text": "The blood pressure, of course, was being helped by many medications and the intra-aortic",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1250.3,
+      "end": 1251.62,
+      "text": "device.",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1251.62,
+      "end": 1256.86,
+      "text": "The bad news was we had no idea whether father carols brain had survived this dramatic",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1256.86,
+      "end": 1258.02,
+      "text": "insult.",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1258.02,
+      "end": 1262.7,
+      "text": "We didn't know if he had been out for 60 seconds or five minutes before the elevator",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1262.7,
+      "end": 1266.02,
+      "text": "doors opened and we started CPR.",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1266.02,
+      "end": 1271.22,
+      "text": "The loyal Legion said that they would pray for father carol and for the physicians.",
+      "speaker": null,
+      "confidence": -0.18838015469637784
+    },
+    {
+      "start": 1271.22,
+      "end": 1276.5,
+      "text": "Even after another expressed profound gratitude for what we had already done.",
+      "speaker": null,
+      "confidence": -0.20196916659673056
+    },
+    {
+      "start": 1276.5,
+      "end": 1282.54,
+      "text": "A mere four weeks later after a full recovery, father carol addressed his congregation.",
+      "speaker": null,
+      "confidence": -0.20196916659673056
+    },
+    {
+      "start": 1282.54,
+      "end": 1287.3,
+      "text": "He expressed gratitude to God and graciously to his physicians.",
+      "speaker": null,
+      "confidence": -0.20196916659673056
+    },
+    {
+      "start": 1287.3,
+      "end": 1292.82,
+      "text": "I too was very grateful, grateful that a kind and revered man who had just been bringing",
+      "speaker": null,
+      "confidence": -0.20196916659673056
+    },
+    {
+      "start": 1292.82,
+      "end": 1297.78,
+      "text": "good wishes and prayers to patients had the good fortune of having his potentially fatal",
+      "speaker": null,
+      "confidence": -0.20196916659673056
+    },
+    {
+      "start": 1297.78,
+      "end": 1300.1000000000001,
+      "text": "heart attack in a hospital.",
+      "speaker": null,
+      "confidence": -0.20196916659673056
+    },
+    {
+      "start": 1300.1,
+      "end": 1305.34,
+      "text": "More precisely in a hospital elevator which opened to the hospital floor where I was standing",
+      "speaker": null,
+      "confidence": -0.21207864505728496
+    },
+    {
+      "start": 1305.34,
+      "end": 1307.3799999999999,
+      "text": "waiting for that elevator.",
+      "speaker": null,
+      "confidence": -0.21207864505728496
+    },
+    {
+      "start": 1307.3799999999999,
+      "end": 1313.62,
+      "text": "The same hospital floor where the cardiac cath lab and CCU were located and where I and",
+      "speaker": null,
+      "confidence": -0.21207864505728496
+    },
+    {
+      "start": 1313.62,
+      "end": 1319.34,
+      "text": "others trained and experienced in just this type of cardiac emergency were still at work",
+      "speaker": null,
+      "confidence": -0.21207864505728496
+    },
+    {
+      "start": 1319.34,
+      "end": 1321.4599999999998,
+      "text": "on a weekend day.",
+      "speaker": null,
+      "confidence": -0.21207864505728496
+    },
+    {
+      "start": 1321.4599999999998,
+      "end": 1327.1,
+      "text": "grateful that after literally falling at my feet as if delivered to me, his heart finally",
+      "speaker": null,
+      "confidence": -0.21207864505728496
+    },
+    {
+      "start": 1327.1,
+      "end": 1329.62,
+      "text": "responded to our treatment.",
+      "speaker": null,
+      "confidence": -0.21207864505728496
+    },
+    {
+      "start": 1329.62,
+      "end": 1333.86,
+      "text": "That would have been impossible to receive in such a timely fashion had he collapsed",
+      "speaker": null,
+      "confidence": -0.23461820529057428
+    },
+    {
+      "start": 1333.86,
+      "end": 1336.7399999999998,
+      "text": "almost anywhere else that day.",
+      "speaker": null,
+      "confidence": -0.23461820529057428
+    },
+    {
+      "start": 1336.7399999999998,
+      "end": 1341.9799999999998,
+      "text": "grateful that the prayers he said for our patients earlier that day were repaid many times",
+      "speaker": null,
+      "confidence": -0.23461820529057428
+    },
+    {
+      "start": 1341.9799999999998,
+      "end": 1347.26,
+      "text": "over by the prayers of his community who had gathered in our waiting room that afternoon",
+      "speaker": null,
+      "confidence": -0.23461820529057428
+    },
+    {
+      "start": 1347.26,
+      "end": 1351.6999999999998,
+      "text": "and subsequently in his church during the harrowing days that followed.",
+      "speaker": null,
+      "confidence": -0.23461820529057428
+    },
+    {
+      "start": 1351.6999999999998,
+      "end": 1355.06,
+      "text": "As the saying goes, timing is everything.",
+      "speaker": null,
+      "confidence": -0.23461820529057428
+    },
+    {
+      "start": 1355.06,
+      "end": 1357.82,
+      "text": "I will always be grateful for father carols, timing.",
+      "speaker": null,
+      "confidence": -0.23461820529057428
+    },
+    {
+      "start": 1359.9399999999998,
+      "end": 1367.8999999999999,
+      "text": "date of event February 2013 and unlikely discovery by the unlikelyest person.",
+      "speaker": null,
+      "confidence": -0.4004242912171379
+    },
+    {
+      "start": 1367.8999999999999,
+      "end": 1375.2199999999998,
+      "text": "Ryan Jones MD, Claudette Dalton MD, Gilbert Uptchurch Jr. MD.",
+      "speaker": null,
+      "confidence": -0.4004242912171379
+    },
+    {
+      "start": 1375.2199999999998,
+      "end": 1381.3,
+      "text": "Editors note this remarkable story is separately told by three different caregivers each",
+      "speaker": null,
+      "confidence": -0.4004242912171379
+    },
+    {
+      "start": 1381.3,
+      "end": 1383.62,
+      "text": "from their unique vantage points.",
+      "speaker": null,
+      "confidence": -0.4004242912171379
+    },
+    {
+      "start": 1383.62,
+      "end": 1390.1799999999998,
+      "text": "The roles of the medical student Dr. Jones, teacher, Dr. Dalton and surgeon Dr. Uptchurch",
+      "speaker": null,
+      "confidence": -0.26983488275763695
+    },
+    {
+      "start": 1390.1799999999998,
+      "end": 1396.58,
+      "text": "were each essential without any one of them the miracle would never have happened.",
+      "speaker": null,
+      "confidence": -0.26983488275763695
+    },
+    {
+      "start": 1396.58,
+      "end": 1397.78,
+      "text": "Part one.",
+      "speaker": null,
+      "confidence": -0.26983488275763695
+    },
+    {
+      "start": 1397.78,
+      "end": 1399.4199999999998,
+      "text": "The student.",
+      "speaker": null,
+      "confidence": -0.26983488275763695
+    },
+    {
+      "start": 1399.4199999999998,
+      "end": 1403.26,
+      "text": "In all honesty I was just trying to pass my exam.",
+      "speaker": null,
+      "confidence": -0.26983488275763695
+    },
+    {
+      "start": 1403.26,
+      "end": 1407.34,
+      "text": "Once a week or so for the first two years of medical school my fellow students and I",
+      "speaker": null,
+      "confidence": -0.26983488275763695
+    },
+    {
+      "start": 1407.34,
+      "end": 1412.3,
+      "text": "had done our short white coats and had contact with patients as part of our clinical",
+      "speaker": null,
+      "confidence": -0.2187403812203356
+    },
+    {
+      "start": 1412.3,
+      "end": 1414.58,
+      "text": "performance development course.",
+      "speaker": null,
+      "confidence": -0.2187403812203356
+    },
+    {
+      "start": 1414.58,
+      "end": 1419.82,
+      "text": "The contact ranged from watching trained physicians interview and examined patients to",
+      "speaker": null,
+      "confidence": -0.2187403812203356
+    },
+    {
+      "start": 1419.82,
+      "end": 1424.4599999999998,
+      "text": "doing the same ourselves under the supervision of our physician teachers.",
+      "speaker": null,
+      "confidence": -0.2187403812203356
+    },
+    {
+      "start": 1424.4599999999998,
+      "end": 1429.1,
+      "text": "On the day that led to this essay I was at the end of my third year of medical school,",
+      "speaker": null,
+      "confidence": -0.2187403812203356
+    },
+    {
+      "start": 1429.1,
+      "end": 1434.4599999999998,
+      "text": "feeling fairly relaxed because the worst of my difficult rotations were behind me.",
+      "speaker": null,
+      "confidence": -0.2187403812203356
+    },
+    {
+      "start": 1434.46,
+      "end": 1439.02,
+      "text": "I was generally comfortable with my skills and obtaining a medical history from a patient",
+      "speaker": null,
+      "confidence": -0.16188410495189912
+    },
+    {
+      "start": 1439.02,
+      "end": 1444.7,
+      "text": "and performing a physical examination and the exercise that day was designed to test those",
+      "speaker": null,
+      "confidence": -0.16188410495189912
+    },
+    {
+      "start": 1444.7,
+      "end": 1450.9,
+      "text": "skills in preparation for the national licensing examination I would take in the near future.",
+      "speaker": null,
+      "confidence": -0.16188410495189912
+    },
+    {
+      "start": 1450.9,
+      "end": 1456.38,
+      "text": "The exercise consisted of a series of volunteer pretend patients, each with a different",
+      "speaker": null,
+      "confidence": -0.16188410495189912
+    },
+    {
+      "start": 1456.38,
+      "end": 1457.9,
+      "text": "faux condition.",
+      "speaker": null,
+      "confidence": -0.16188410495189912
+    },
+    {
+      "start": 1457.9,
+      "end": 1462.8600000000001,
+      "text": "From whom we students were expected to extract the relevant information to lead us to the",
+      "speaker": null,
+      "confidence": -0.16188410495189912
+    },
+    {
+      "start": 1462.86,
+      "end": 1466.34,
+      "text": "diagnosis the actors were pretending to have.",
+      "speaker": null,
+      "confidence": -0.1707124447603838
+    },
+    {
+      "start": 1466.34,
+      "end": 1468.1,
+      "text": "It was a little like a game.",
+      "speaker": null,
+      "confidence": -0.1707124447603838
+    },
+    {
+      "start": 1468.1,
+      "end": 1474.5,
+      "text": "These pretend patients revealed only the information we students elicited by careful questioning.",
+      "speaker": null,
+      "confidence": -0.1707124447603838
+    },
+    {
+      "start": 1474.5,
+      "end": 1478.2199999999998,
+      "text": "After the questioning we went through the motions of a physical examination directed",
+      "speaker": null,
+      "confidence": -0.1707124447603838
+    },
+    {
+      "start": 1478.2199999999998,
+      "end": 1483.26,
+      "text": "at where we thought the problem might be based on our interview with the patient and then",
+      "speaker": null,
+      "confidence": -0.1707124447603838
+    },
+    {
+      "start": 1483.26,
+      "end": 1489.3,
+      "text": "we summarized our treatment plan to both the patient and a physician proctor for the exam.",
+      "speaker": null,
+      "confidence": -0.1707124447603838
+    },
+    {
+      "start": 1489.3,
+      "end": 1492.62,
+      "text": "Once we finish the case we moved on to the next.",
+      "speaker": null,
+      "confidence": -0.1707124447603838
+    },
+    {
+      "start": 1492.62,
+      "end": 1496.8999999999999,
+      "text": "When I walked into Jim's room I had just finished a previous case where I thought I could",
+      "speaker": null,
+      "confidence": -0.18422509989607225
+    },
+    {
+      "start": 1496.8999999999999,
+      "end": 1498.26,
+      "text": "have done better.",
+      "speaker": null,
+      "confidence": -0.18422509989607225
+    },
+    {
+      "start": 1498.26,
+      "end": 1504.1399999999999,
+      "text": "I belatedly realized questions I should have asked and was kicking myself for the mistakes.",
+      "speaker": null,
+      "confidence": -0.18422509989607225
+    },
+    {
+      "start": 1504.1399999999999,
+      "end": 1508.1,
+      "text": "Nonetheless I told myself to let it go and focus on the next patient.",
+      "speaker": null,
+      "confidence": -0.18422509989607225
+    },
+    {
+      "start": 1508.1,
+      "end": 1511.9799999999998,
+      "text": "Jim, a 75-year-old retired engineer.",
+      "speaker": null,
+      "confidence": -0.18422509989607225
+    },
+    {
+      "start": 1511.9799999999998,
+      "end": 1515.1799999999998,
+      "text": "Fortunately Jim's story was fairly straightforward.",
+      "speaker": null,
+      "confidence": -0.18422509989607225
+    },
+    {
+      "start": 1515.1799999999998,
+      "end": 1521.26,
+      "text": "He conveyed risk factors in his history for an abdominal aortic aneurysm and abnormal",
+      "speaker": null,
+      "confidence": -0.18422509989607225
+    },
+    {
+      "start": 1521.34,
+      "end": 1526.86,
+      "text": "and potentially dangerous bulge in the aorta, the main artery in the body that courses",
+      "speaker": null,
+      "confidence": -0.17245803995335357
+    },
+    {
+      "start": 1526.86,
+      "end": 1529.98,
+      "text": "from the heart through the chest and abdomen.",
+      "speaker": null,
+      "confidence": -0.17245803995335357
+    },
+    {
+      "start": 1529.98,
+      "end": 1536.06,
+      "text": "And he reported symptoms that could be explained by a large abdominal mass or aneurysm.",
+      "speaker": null,
+      "confidence": -0.17245803995335357
+    },
+    {
+      "start": 1536.06,
+      "end": 1542.46,
+      "text": "When it came time for the physical examination I knew the abdomen would be my primary focus.",
+      "speaker": null,
+      "confidence": -0.17245803995335357
+    },
+    {
+      "start": 1542.46,
+      "end": 1547.7,
+      "text": "The physical exam of the abdomen is an important part of a physician's education of course,",
+      "speaker": null,
+      "confidence": -0.17245803995335357
+    },
+    {
+      "start": 1547.78,
+      "end": 1552.02,
+      "text": "but I was just focusing on making sure I got all the steps right so the preceptor observing",
+      "speaker": null,
+      "confidence": -0.15637524360049088
+    },
+    {
+      "start": 1552.02,
+      "end": 1557.94,
+      "text": "me on closed circuit TV from another room would see I knew what I was doing.",
+      "speaker": null,
+      "confidence": -0.15637524360049088
+    },
+    {
+      "start": 1557.94,
+      "end": 1563.02,
+      "text": "In this case I was going through the motions of looking for an abdominal mass or an abdominal",
+      "speaker": null,
+      "confidence": -0.15637524360049088
+    },
+    {
+      "start": 1563.02,
+      "end": 1565.02,
+      "text": "aortic aneurysm.",
+      "speaker": null,
+      "confidence": -0.15637524360049088
+    },
+    {
+      "start": 1565.02,
+      "end": 1571.22,
+      "text": "The latter in particular can be detected by feeling a pulsating, beating mass in the abdomen,",
+      "speaker": null,
+      "confidence": -0.15637524360049088
+    },
+    {
+      "start": 1571.22,
+      "end": 1577.02,
+      "text": "or by hearing a brute, a sound from turbulent blood flow with a stethoscope.",
+      "speaker": null,
+      "confidence": -0.15637524360049088
+    },
+    {
+      "start": 1577.02,
+      "end": 1581.9,
+      "text": "With Jim I wasn't expecting to find anything of course, he was a pretend patient.",
+      "speaker": null,
+      "confidence": -0.1748943328857422
+    },
+    {
+      "start": 1581.9,
+      "end": 1588.46,
+      "text": "I vividly recall the woe moment when I thought I felt a pulsating mass in Jim's abdomen,",
+      "speaker": null,
+      "confidence": -0.1748943328857422
+    },
+    {
+      "start": 1588.46,
+      "end": 1590.78,
+      "text": "right where the aorta should be.",
+      "speaker": null,
+      "confidence": -0.1748943328857422
+    },
+    {
+      "start": 1590.78,
+      "end": 1596.82,
+      "text": "I took a step back from the exam table and collected my thoughts, then listening to his abdomen,",
+      "speaker": null,
+      "confidence": -0.1748943328857422
+    },
+    {
+      "start": 1596.82,
+      "end": 1603.82,
+      "text": "I thought I heard a brute, adding weight to my diagnosis of an abdominal aortic aneurysm,",
+      "speaker": null,
+      "confidence": -0.1748943328857422
+    },
+    {
+      "start": 1603.82,
+      "end": 1605.54,
+      "text": "a real one.",
+      "speaker": null,
+      "confidence": -0.1748943328857422
+    },
+    {
+      "start": 1605.58,
+      "end": 1610.18,
+      "text": "It seemed odd to me that Jim would be volunteering for this case, I thought he must be a",
+      "speaker": null,
+      "confidence": -0.17521427472432455
+    },
+    {
+      "start": 1610.18,
+      "end": 1615.86,
+      "text": "wringer, a patient with an actual disease thrown into the test setting to see if the students",
+      "speaker": null,
+      "confidence": -0.17521427472432455
+    },
+    {
+      "start": 1615.86,
+      "end": 1620.5,
+      "text": "would detect a real condition, in this case a very serious one.",
+      "speaker": null,
+      "confidence": -0.17521427472432455
+    },
+    {
+      "start": 1620.5,
+      "end": 1625.3799999999999,
+      "text": "Rumor had it that sometimes national examiners do that for the licensing tests, but this",
+      "speaker": null,
+      "confidence": -0.17521427472432455
+    },
+    {
+      "start": 1625.3799999999999,
+      "end": 1630.58,
+      "text": "was just a clinical skills course as part of medical school, highly unlikely to have a patient",
+      "speaker": null,
+      "confidence": -0.17521427472432455
+    },
+    {
+      "start": 1630.58,
+      "end": 1635.46,
+      "text": "with a real disease volunteering to play the part for the students in this setting.",
+      "speaker": null,
+      "confidence": -0.17521427472432455
+    },
+    {
+      "start": 1635.46,
+      "end": 1641.46,
+      "text": "I was so taken aback by what I felt and heard that I broke character for a moment and addressed",
+      "speaker": null,
+      "confidence": -0.12070165009334169
+    },
+    {
+      "start": 1641.46,
+      "end": 1646.18,
+      "text": "Jim as a potential real patient, rather than a pretend patient.",
+      "speaker": null,
+      "confidence": -0.12070165009334169
+    },
+    {
+      "start": 1646.18,
+      "end": 1650.66,
+      "text": "After all he was reporting to have symptoms, I needed to be sure that what he was saying",
+      "speaker": null,
+      "confidence": -0.12070165009334169
+    },
+    {
+      "start": 1650.66,
+      "end": 1655.94,
+      "text": "wasn't true, because the symptoms he was describing would have raised concern for leakage",
+      "speaker": null,
+      "confidence": -0.12070165009334169
+    },
+    {
+      "start": 1655.94,
+      "end": 1661.7,
+      "text": "from the aneurysm or impending rupture, a highly fatal complication.",
+      "speaker": null,
+      "confidence": -0.12070165009334169
+    },
+    {
+      "start": 1661.7,
+      "end": 1665.3,
+      "text": "Do you know you might have an abdominal aortic aneurysm?",
+      "speaker": null,
+      "confidence": -0.12070165009334169
+    },
+    {
+      "start": 1665.3,
+      "end": 1667.3799999999999,
+      "text": "Jim stayed in character.",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1667.3799999999999,
+      "end": 1668.82,
+      "text": "What's an aneurysm?",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1668.82,
+      "end": 1674.98,
+      "text": "He asked, even though his job that day was to portray a patient with an abdominal aortic aneurysm,",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1674.98,
+      "end": 1678.5,
+      "text": "and he had been fully prepped in the condition he was pretending to have.",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1679.46,
+      "end": 1684.1,
+      "text": "Later I learned that all the symptoms Jim had complained about to me were, indeed,",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1684.1,
+      "end": 1685.78,
+      "text": "pretend just part of the test.",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1686.34,
+      "end": 1688.4199999999998,
+      "text": "In fact, he had never had any symptoms.",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1688.98,
+      "end": 1693.62,
+      "text": "It turns out that many patients with real abdominal aortic aneurysms don't have",
+      "speaker": null,
+      "confidence": -0.1312214611022453
+    },
+    {
+      "start": 1694.5,
+      "end": 1696.26,
+      "text": "sometimes until it's too late.",
+      "speaker": null,
+      "confidence": -0.15087575912475587
+    },
+    {
+      "start": 1697.1399999999999,
+      "end": 1702.9799999999998,
+      "text": "I reported my findings to my preceptor, Dr. Dalton, as part of my responsibility to present the",
+      "speaker": null,
+      "confidence": -0.15087575912475587
+    },
+    {
+      "start": 1702.9799999999998,
+      "end": 1705.9399999999998,
+      "text": "case as a doctor would when discussing a real patient.",
+      "speaker": null,
+      "confidence": -0.15087575912475587
+    },
+    {
+      "start": 1706.8999999999999,
+      "end": 1711.6999999999998,
+      "text": "Dr. Dalton seemed skeptical of my findings of an abdominal aortic aneurysm",
+      "speaker": null,
+      "confidence": -0.15087575912475587
+    },
+    {
+      "start": 1711.6999999999998,
+      "end": 1714.26,
+      "text": "anepation to thought he was pretending to have one.",
+      "speaker": null,
+      "confidence": -0.15087575912475587
+    },
+    {
+      "start": 1714.9799999999998,
+      "end": 1719.4599999999998,
+      "text": "I wondered to myself whether it was even safe for a patient with a real aneurysm",
+      "speaker": null,
+      "confidence": -0.15087575912475587
+    },
+    {
+      "start": 1719.4599999999998,
+      "end": 1722.8999999999999,
+      "text": "to have his belly poked and prodded by student after student.",
+      "speaker": null,
+      "confidence": -0.15087575912475587
+    },
+    {
+      "start": 1723.46,
+      "end": 1726.9,
+      "text": "But I assumed everyone knew what they were doing, including Jim,",
+      "speaker": null,
+      "confidence": -0.10585793410197343
+    },
+    {
+      "start": 1726.9,
+      "end": 1729.0600000000002,
+      "text": "and that my concerns were above my pay grade.",
+      "speaker": null,
+      "confidence": -0.10585793410197343
+    },
+    {
+      "start": 1729.8600000000001,
+      "end": 1734.98,
+      "text": "Keeping in line with the test protocol, I moved on to my next pretend patient of the day.",
+      "speaker": null,
+      "confidence": -0.10585793410197343
+    },
+    {
+      "start": 1735.5400000000002,
+      "end": 1740.02,
+      "text": "Each of the students saw eight such volunteers in the same day as part of this testing.",
+      "speaker": null,
+      "confidence": -0.10585793410197343
+    },
+    {
+      "start": 1741.22,
+      "end": 1746.26,
+      "text": "When Jim's aneurysm was subsequently confirmed by his physicians and the surgical",
+      "speaker": null,
+      "confidence": -0.10585793410197343
+    },
+    {
+      "start": 1746.26,
+      "end": 1749.38,
+      "text": "correction performed, there was quite a media storm.",
+      "speaker": null,
+      "confidence": -0.10585793410197343
+    },
+    {
+      "start": 1750.1000000000001,
+      "end": 1755.5400000000002,
+      "text": "UVA medical student diagnosis actor with life-threatening condition during practice exam.",
+      "speaker": null,
+      "confidence": -0.1770527097913954
+    },
+    {
+      "start": 1756.5,
+      "end": 1759.3000000000002,
+      "text": "Med student discovers real disease and fake patient.",
+      "speaker": null,
+      "confidence": -0.1770527097913954
+    },
+    {
+      "start": 1760.1000000000001,
+      "end": 1763.7800000000002,
+      "text": "UVA med student saves man's life during training exam.",
+      "speaker": null,
+      "confidence": -0.1770527097913954
+    },
+    {
+      "start": 1764.42,
+      "end": 1768.3400000000001,
+      "text": "Med student saves life of elderly man acting as pretend patient.",
+      "speaker": null,
+      "confidence": -0.1770527097913954
+    },
+    {
+      "start": 1768.98,
+      "end": 1773.14,
+      "text": "I received congratulatory emails from the president of the university,",
+      "speaker": null,
+      "confidence": -0.1770527097913954
+    },
+    {
+      "start": 1773.14,
+      "end": 1776.42,
+      "text": "the dean of the medical school and the CEO of the hospital.",
+      "speaker": null,
+      "confidence": -0.1770527097913954
+    },
+    {
+      "start": 1777.3000000000002,
+      "end": 1781.94,
+      "text": "All the fuss took me by surprise, but I enjoyed getting to share the story with so many people.",
+      "speaker": null,
+      "confidence": -0.14466828716044522
+    },
+    {
+      "start": 1782.5,
+      "end": 1784.5800000000002,
+      "text": "Really, I was just trying to pass my exam.",
+      "speaker": null,
+      "confidence": -0.14466828716044522
+    },
+    {
+      "start": 1785.38,
+      "end": 1790.5,
+      "text": "Most meaningful to me, Jim and his wife were extraordinarily grateful,",
+      "speaker": null,
+      "confidence": -0.14466828716044522
+    },
+    {
+      "start": 1790.5,
+      "end": 1792.66,
+      "text": "telling everyone I had saved his life.",
+      "speaker": null,
+      "confidence": -0.14466828716044522
+    },
+    {
+      "start": 1793.38,
+      "end": 1799.22,
+      "text": "But as I told the media, Jim and I were both just fortunate to be in the right place at the right time.",
+      "speaker": null,
+      "confidence": -0.14466828716044522
+    },
+    {
+      "start": 1801.38,
+      "end": 1803.3000000000002,
+      "text": "Part two, the teacher.",
+      "speaker": null,
+      "confidence": -0.14466828716044522
+    },
+    {
+      "start": 1803.7,
+      "end": 1810.5,
+      "text": "I have the privilege of supervising medical students who are early in their training and learning",
+      "speaker": null,
+      "confidence": -0.2137917738694411
+    },
+    {
+      "start": 1810.5,
+      "end": 1813.46,
+      "text": "to interview and examine patients for the first time.",
+      "speaker": null,
+      "confidence": -0.2137917738694411
+    },
+    {
+      "start": 1814.18,
+      "end": 1818.6599999999999,
+      "text": "One of our most effective teaching strategies is with, quote,",
+      "speaker": null,
+      "confidence": -0.2137917738694411
+    },
+    {
+      "start": 1818.6599999999999,
+      "end": 1825.7,
+      "text": "Standardized Patients, unquote, local residents who portray a patient scenario for medical students",
+      "speaker": null,
+      "confidence": -0.2137917738694411
+    },
+    {
+      "start": 1825.7,
+      "end": 1829.06,
+      "text": "to practice their skills for little or no pay.",
+      "speaker": null,
+      "confidence": -0.2137917738694411
+    },
+    {
+      "start": 1829.62,
+      "end": 1836.1799999999998,
+      "text": "These pretend patients are prepped on how to give consistent histories and behaviors",
+      "speaker": null,
+      "confidence": -0.11473304346988075
+    },
+    {
+      "start": 1836.1799999999998,
+      "end": 1842.4199999999998,
+      "text": "to all the students who examine them. That is no mean feat when you are allowing dozens of",
+      "speaker": null,
+      "confidence": -0.11473304346988075
+    },
+    {
+      "start": 1842.4199999999998,
+      "end": 1848.1,
+      "text": "students to question, pummel and fumble through a history and physical exam.",
+      "speaker": null,
+      "confidence": -0.11473304346988075
+    },
+    {
+      "start": 1849.3799999999999,
+      "end": 1856.74,
+      "text": "Jim is a retired executive who has volunteered his time for many years to portray patients with",
+      "speaker": null,
+      "confidence": -0.11473304346988075
+    },
+    {
+      "start": 1856.82,
+      "end": 1864.1,
+      "text": "various conditions. Jim's wife also is a standardized patient and the two of them have a sweet,",
+      "speaker": null,
+      "confidence": -0.12561540170149368
+    },
+    {
+      "start": 1864.42,
+      "end": 1871.6200000000001,
+      "text": "caring relationship that is a joy to witness. They really enjoy contributing together to medical",
+      "speaker": null,
+      "confidence": -0.12561540170149368
+    },
+    {
+      "start": 1871.6200000000001,
+      "end": 1879.46,
+      "text": "education in this unique way. On the day in question, Jim was acting as a patient with a possible",
+      "speaker": null,
+      "confidence": -0.12561540170149368
+    },
+    {
+      "start": 1879.46,
+      "end": 1886.42,
+      "text": "leaking abdominal aortic aneurysm. As an aside, his wife was portraying a depressed patient",
+      "speaker": null,
+      "confidence": -0.12561540170149368
+    },
+    {
+      "start": 1886.42,
+      "end": 1893.94,
+      "text": "for the students that day. The aorta is the main artery in the abdomen and it sometimes develops",
+      "speaker": null,
+      "confidence": -0.10899716104779925
+    },
+    {
+      "start": 1893.94,
+      "end": 1902.3400000000001,
+      "text": "a defect that causes it to balloon. This balloon is called an aneurysm. As the ballooning aorta",
+      "speaker": null,
+      "confidence": -0.10899716104779925
+    },
+    {
+      "start": 1902.3400000000001,
+      "end": 1910.3400000000001,
+      "text": "grows bigger, it can leak and even rupture to very serious and potentially lethal complications.",
+      "speaker": null,
+      "confidence": -0.10899716104779925
+    },
+    {
+      "start": 1911.1399999999999,
+      "end": 1917.1399999999999,
+      "text": "The objective for the students examining Jim was to get a history of underlying risk factors for",
+      "speaker": null,
+      "confidence": -0.1173669460207917
+    },
+    {
+      "start": 1917.1399999999999,
+      "end": 1923.1399999999999,
+      "text": "aneurysms such as high blood pressure, smoking and disease in other blood vessels,",
+      "speaker": null,
+      "confidence": -0.1173669460207917
+    },
+    {
+      "start": 1923.6999999999998,
+      "end": 1929.86,
+      "text": "as well as to obtain a history of belly pain. Then the students were expected to do the proper",
+      "speaker": null,
+      "confidence": -0.1173669460207917
+    },
+    {
+      "start": 1929.86,
+      "end": 1936.26,
+      "text": "abdominal exam, focusing on findings that might indicate the presence of an aneurysm, such as a",
+      "speaker": null,
+      "confidence": -0.1173669460207917
+    },
+    {
+      "start": 1936.26,
+      "end": 1943.46,
+      "text": "mass that was pulsating, a widened aorta, or an abnormal sound of turbulent blood flow,",
+      "speaker": null,
+      "confidence": -0.13974152054897573
+    },
+    {
+      "start": 1943.46,
+      "end": 1951.3,
+      "text": "called a broot. No one expected there to be real physical findings. After all, the standardized",
+      "speaker": null,
+      "confidence": -0.13974152054897573
+    },
+    {
+      "start": 1951.3,
+      "end": 1957.06,
+      "text": "patients portray all sorts of diseases that they don't have and for which they should have",
+      "speaker": null,
+      "confidence": -0.13974152054897573
+    },
+    {
+      "start": 1957.06,
+      "end": 1964.18,
+      "text": "no real signs on physical examination. The exercise was to ensure the students asked the right",
+      "speaker": null,
+      "confidence": -0.13974152054897573
+    },
+    {
+      "start": 1964.26,
+      "end": 1970.74,
+      "text": "questions in the right way and went through the motions of the exam correctly. My role was to",
+      "speaker": null,
+      "confidence": -0.09253015301444313
+    },
+    {
+      "start": 1970.74,
+      "end": 1978.74,
+      "text": "watch the exam in real time on a closed circuit TV in another room and then listen while the student",
+      "speaker": null,
+      "confidence": -0.09253015301444313
+    },
+    {
+      "start": 1978.74,
+      "end": 1985.94,
+      "text": "presented the patient to me, a test of his or her ability to organize the information and give it back",
+      "speaker": null,
+      "confidence": -0.09253015301444313
+    },
+    {
+      "start": 1985.94,
+      "end": 1993.8600000000001,
+      "text": "reliably. Ryan Jones was the last student of the day. I had observed and listened to",
+      "speaker": null,
+      "confidence": -0.09253015301444313
+    },
+    {
+      "start": 1993.86,
+      "end": 2002.02,
+      "text": "seven others that day and 24 others in the three afternoons that week prior to this session. Hence,",
+      "speaker": null,
+      "confidence": -0.12046426471910979
+    },
+    {
+      "start": 2002.02,
+      "end": 2008.8999999999999,
+      "text": "Ryan was the 30 second medical student to examine Jim's belly. Ryan did a nice job on both his",
+      "speaker": null,
+      "confidence": -0.12046426471910979
+    },
+    {
+      "start": 2008.8999999999999,
+      "end": 2016.58,
+      "text": "history and physical examination and his presentation was also well done. But when he told me that he had",
+      "speaker": null,
+      "confidence": -0.12046426471910979
+    },
+    {
+      "start": 2016.58,
+      "end": 2023.78,
+      "text": "felt a pulsating mass and heard a broot over the abdominal aorta, I admit to being a little",
+      "speaker": null,
+      "confidence": -0.12046426471910979
+    },
+    {
+      "start": 2023.78,
+      "end": 2031.06,
+      "text": "peaved. He's making that up or imagining it, I thought. I challenged him and asked if he was saying",
+      "speaker": null,
+      "confidence": -0.11259037569949501
+    },
+    {
+      "start": 2031.06,
+      "end": 2039.3799999999999,
+      "text": "that to represent what he would have heard in a real patient. No, he insisted. I really felt a mass",
+      "speaker": null,
+      "confidence": -0.11259037569949501
+    },
+    {
+      "start": 2039.3799999999999,
+      "end": 2047.1399999999999,
+      "text": "and heard a broot. Something about Ryan's quiet assurance got me out of the chair from my viewing",
+      "speaker": null,
+      "confidence": -0.11259037569949501
+    },
+    {
+      "start": 2047.14,
+      "end": 2053.78,
+      "text": "booth and down the hall to Jim's room. He was already dressed and ready to leave, but readily",
+      "speaker": null,
+      "confidence": -0.10993145836724175
+    },
+    {
+      "start": 2053.78,
+      "end": 2061.86,
+      "text": "agreed to let me examine his abdomen. And there they were an unmistakable mass and broot.",
+      "speaker": null,
+      "confidence": -0.10993145836724175
+    },
+    {
+      "start": 2062.58,
+      "end": 2070.82,
+      "text": "Jeez, I couldn't believe I almost dismissed Ryan's findings as imaginary. By this time,",
+      "speaker": null,
+      "confidence": -0.10993145836724175
+    },
+    {
+      "start": 2070.82,
+      "end": 2077.06,
+      "text": "Jim was looking a bit confused. I told him that Ryan had felt and heard something unusual",
+      "speaker": null,
+      "confidence": -0.10993145836724175
+    },
+    {
+      "start": 2077.06,
+      "end": 2084.1,
+      "text": "and that I had confirmed it. My advice was to go to see his primary care doctor sooner rather than",
+      "speaker": null,
+      "confidence": -0.10433236213579569
+    },
+    {
+      "start": 2084.1,
+      "end": 2092.42,
+      "text": "later and get an abdominal ultrasound. Jim didn't seem entirely convinced. He felt fine, looked fine,",
+      "speaker": null,
+      "confidence": -0.10433236213579569
+    },
+    {
+      "start": 2092.42,
+      "end": 2099.86,
+      "text": "and had taken good care of himself. But he did say I could talk to his wife who was finishing up her",
+      "speaker": null,
+      "confidence": -0.10433236213579569
+    },
+    {
+      "start": 2099.94,
+      "end": 2107.1400000000003,
+      "text": "performance in another examination room. That sweet woman looked her husband in the eyes and",
+      "speaker": null,
+      "confidence": -0.1505509912967682
+    },
+    {
+      "start": 2107.1400000000003,
+      "end": 2115.06,
+      "text": "started issuing orders. He would be going to see his physician. Clearly this soft spoken,",
+      "speaker": null,
+      "confidence": -0.1505509912967682
+    },
+    {
+      "start": 2115.06,
+      "end": 2123.38,
+      "text": "rosy-cheeked 70 plus tiny lady was in charge of the situation. Impressive, especially considering",
+      "speaker": null,
+      "confidence": -0.1505509912967682
+    },
+    {
+      "start": 2123.46,
+      "end": 2130.26,
+      "text": "she must have been emotionally and physically exhausted after play acting as a depressed patient for",
+      "speaker": null,
+      "confidence": -0.14402230937829177
+    },
+    {
+      "start": 2130.26,
+      "end": 2136.5,
+      "text": "32 medical students that week alone. I knew she would make her husband do the right thing.",
+      "speaker": null,
+      "confidence": -0.14402230937829177
+    },
+    {
+      "start": 2138.1,
+      "end": 2144.9,
+      "text": "Indeed, Jim's wife marched him straight to his doctor. The aneurysm was confirmed and the",
+      "speaker": null,
+      "confidence": -0.14402230937829177
+    },
+    {
+      "start": 2144.9,
+      "end": 2152.82,
+      "text": "surgery was done by doctor Uptchurch. Without Ryan's good exam, his mention of something no one else",
+      "speaker": null,
+      "confidence": -0.14402230937829177
+    },
+    {
+      "start": 2152.9,
+      "end": 2161.78,
+      "text": "had heard or felt and his quiet but confident insistence that it was real. Who knows when or if",
+      "speaker": null,
+      "confidence": -0.15356177177982053
+    },
+    {
+      "start": 2161.78,
+      "end": 2171.06,
+      "text": "Jim's aneurysm would have been discovered in time. Part 3, the surgeon. I see hundreds of",
+      "speaker": null,
+      "confidence": -0.15356177177982053
+    },
+    {
+      "start": 2171.06,
+      "end": 2176.9,
+      "text": "patients a year for surgery on diseased blood vessels, referred from fellow surgeons and other",
+      "speaker": null,
+      "confidence": -0.15356177177982053
+    },
+    {
+      "start": 2176.98,
+      "end": 2182.58,
+      "text": "physicians all over Virginia and around the country. But in my more than 20 years performing",
+      "speaker": null,
+      "confidence": -0.11781946818033855
+    },
+    {
+      "start": 2182.58,
+      "end": 2188.34,
+      "text": "vascular surgery, seeing and operating on thousands of patients, I have never received a patient",
+      "speaker": null,
+      "confidence": -0.11781946818033855
+    },
+    {
+      "start": 2188.34,
+      "end": 2195.06,
+      "text": "referral like this one and I doubt I ever will again. Jim came to me after a medical student named",
+      "speaker": null,
+      "confidence": -0.11781946818033855
+    },
+    {
+      "start": 2195.06,
+      "end": 2202.6600000000003,
+      "text": "Ryan Jones felt a pulsating mass and heard a brute, which is the sound of abnormal turbulent blood flow",
+      "speaker": null,
+      "confidence": -0.11781946818033855
+    },
+    {
+      "start": 2202.74,
+      "end": 2208.8999999999996,
+      "text": "in Jim's abdomen. Jones's examination took place as part of our university medical schools",
+      "speaker": null,
+      "confidence": -0.1376108981595181
+    },
+    {
+      "start": 2208.8999999999996,
+      "end": 2215.2999999999997,
+      "text": "standardized patient program, where involuntars pretend to have a certain condition to help teach our",
+      "speaker": null,
+      "confidence": -0.1376108981595181
+    },
+    {
+      "start": 2215.2999999999997,
+      "end": 2221.06,
+      "text": "medical students. Jim was supposed to be just an actor pretending to have an aneurysm so the",
+      "speaker": null,
+      "confidence": -0.1376108981595181
+    },
+    {
+      "start": 2221.06,
+      "end": 2226.3399999999997,
+      "text": "students could practice their skills. Ryan Jones must have been imagining the findings, right?",
+      "speaker": null,
+      "confidence": -0.1376108981595181
+    },
+    {
+      "start": 2226.98,
+      "end": 2231.2999999999997,
+      "text": "None of the other students who examine Jim that day felt or heard anything abnormal.",
+      "speaker": null,
+      "confidence": -0.1376108981595181
+    },
+    {
+      "start": 2232.1800000000003,
+      "end": 2238.02,
+      "text": "Perhaps it was the power of suggestion. Jones knew what he was looking for so he imagined he found it.",
+      "speaker": null,
+      "confidence": -0.10791131221886838
+    },
+    {
+      "start": 2238.82,
+      "end": 2245.46,
+      "text": "No, this was a real aneurysm in a patient pretending to have one. The mass and the brute sound",
+      "speaker": null,
+      "confidence": -0.10791131221886838
+    },
+    {
+      "start": 2245.46,
+      "end": 2250.6600000000003,
+      "text": "were confirmed by Dr. Dalton, his proctor for the day and the patient was referred to me after",
+      "speaker": null,
+      "confidence": -0.10791131221886838
+    },
+    {
+      "start": 2250.6600000000003,
+      "end": 2257.38,
+      "text": "an ultrasound confirmed the finding. When I evaluated Jim, I observed a thin, fit and elderly male,",
+      "speaker": null,
+      "confidence": -0.10791131221886838
+    },
+    {
+      "start": 2257.46,
+      "end": 2263.06,
+      "text": "the classic appearance of patients with abdominal aortic aneurysms. He had no symptoms,",
+      "speaker": null,
+      "confidence": -0.08679818546070772
+    },
+    {
+      "start": 2263.06,
+      "end": 2269.3,
+      "text": "whatsoever, and he was sure this was some kind of mistake. Both he and his wife were nervous about",
+      "speaker": null,
+      "confidence": -0.08679818546070772
+    },
+    {
+      "start": 2269.3,
+      "end": 2274.98,
+      "text": "the diagnosis and the treatment that would be required. Indeed, I confirmed the medical students",
+      "speaker": null,
+      "confidence": -0.08679818546070772
+    },
+    {
+      "start": 2274.98,
+      "end": 2281.3,
+      "text": "physical examination findings and the diagnosis of an abdominal aortic aneurysm was confirmed by",
+      "speaker": null,
+      "confidence": -0.08679818546070772
+    },
+    {
+      "start": 2281.3,
+      "end": 2288.5800000000004,
+      "text": "Katzgan, a special type of x-ray. Surgery has come a long way for this problem in recent years.",
+      "speaker": null,
+      "confidence": -0.14309104919433593
+    },
+    {
+      "start": 2288.5800000000004,
+      "end": 2294.1800000000003,
+      "text": "In the past, we opened up the abdomen with a large incision and performed a lengthy and risky",
+      "speaker": null,
+      "confidence": -0.14309104919433593
+    },
+    {
+      "start": 2294.1800000000003,
+      "end": 2301.6200000000003,
+      "text": "resection removal of the aneurysm and replacement with a tube, graft, made of artificial material.",
+      "speaker": null,
+      "confidence": -0.14309104919433593
+    },
+    {
+      "start": 2302.34,
+      "end": 2308.02,
+      "text": "Now, in most patients, we are able to fix the ballooning vessel by snaking what we call an",
+      "speaker": null,
+      "confidence": -0.14309104919433593
+    },
+    {
+      "start": 2308.02,
+      "end": 2314.9,
+      "text": "endograft into the aorta through a small incision in the patient's groin. The endograft is",
+      "speaker": null,
+      "confidence": -0.10553161544029159
+    },
+    {
+      "start": 2314.9,
+      "end": 2321.38,
+      "text": "like the inner tube of a tire. We inflate it within the diseased portion of the aorta and it stabilizes",
+      "speaker": null,
+      "confidence": -0.10553161544029159
+    },
+    {
+      "start": 2321.38,
+      "end": 2327.86,
+      "text": "the blood vessel, preventing it from leaking or bursting. I performed this procedure on Jim and he was",
+      "speaker": null,
+      "confidence": -0.10553161544029159
+    },
+    {
+      "start": 2327.86,
+      "end": 2334.1,
+      "text": "able to go home the next day without any complications. He was stunned by how all this happened,",
+      "speaker": null,
+      "confidence": -0.10553161544029159
+    },
+    {
+      "start": 2334.2599999999998,
+      "end": 2339.22,
+      "text": "but he and his wife were very grateful to the medical student, the students teacher and me",
+      "speaker": null,
+      "confidence": -0.12987143128782838
+    },
+    {
+      "start": 2339.22,
+      "end": 2345.06,
+      "text": "for preventing what could have been a disastrous outcome had the aneurysm not been detected early.",
+      "speaker": null,
+      "confidence": -0.12987143128782838
+    },
+    {
+      "start": 2345.7799999999997,
+      "end": 2353.14,
+      "text": "At the time of surgery, Jim had a six centimeter approximately 2.5 inches size aneurysm.",
+      "speaker": null,
+      "confidence": -0.12987143128782838
+    },
+    {
+      "start": 2353.7,
+      "end": 2360.3399999999997,
+      "text": "Aneurysms can grow rapidly. Studies have shown that aneurysms of six centimeters in males",
+      "speaker": null,
+      "confidence": -0.12987143128782838
+    },
+    {
+      "start": 2360.42,
+      "end": 2366.26,
+      "text": "have an 8 to 10 percent chance of rupturing each year. The death rate from a ruptured aneurysm is",
+      "speaker": null,
+      "confidence": -0.10846452152027804
+    },
+    {
+      "start": 2366.26,
+      "end": 2372.42,
+      "text": "greater than 50 percent. However, if we can fix the aneurysm before it ruptures, as we were able to do",
+      "speaker": null,
+      "confidence": -0.10846452152027804
+    },
+    {
+      "start": 2372.42,
+      "end": 2379.94,
+      "text": "with Jim, the death rate is reduced dramatically to only 1 to 5 percent. Even more remarkably,",
+      "speaker": null,
+      "confidence": -0.10846452152027804
+    },
+    {
+      "start": 2379.94,
+      "end": 2385.6200000000003,
+      "text": "studies have been done testing skilled physicians abilities to detect aneurysms in patients who",
+      "speaker": null,
+      "confidence": -0.10846452152027804
+    },
+    {
+      "start": 2385.7,
+      "end": 2392.02,
+      "text": "are known to have aneurysms present. Even in the best of hands, physical examination can only",
+      "speaker": null,
+      "confidence": -0.09179318204839179
+    },
+    {
+      "start": 2392.02,
+      "end": 2398.3399999999997,
+      "text": "detect aneurysm 50 percent of the time. That's because physical findings of aneurysms and many",
+      "speaker": null,
+      "confidence": -0.09179318204839179
+    },
+    {
+      "start": 2398.3399999999997,
+      "end": 2405.94,
+      "text": "other conditions can often be subtle, transitory or absent entirely. The physical examination is as",
+      "speaker": null,
+      "confidence": -0.09179318204839179
+    },
+    {
+      "start": 2405.94,
+      "end": 2413.14,
+      "text": "often the art of medicine, as it is the science of medicine. Ryan Jones was by no means a skilled",
+      "speaker": null,
+      "confidence": -0.09179318204839179
+    },
+    {
+      "start": 2413.22,
+      "end": 2418.74,
+      "text": "examiner. He was still a medical student early in his training, but he was a medical student with",
+      "speaker": null,
+      "confidence": -0.1313959204632303
+    },
+    {
+      "start": 2418.74,
+      "end": 2424.1,
+      "text": "a stute observation skills and the confidence to pursue what he believed he discovered,",
+      "speaker": null,
+      "confidence": -0.1313959204632303
+    },
+    {
+      "start": 2424.1,
+      "end": 2430.9,
+      "text": "no matter how unlikely it may have been. He may well have saved Jim's life. It was Jim's good",
+      "speaker": null,
+      "confidence": -0.1313959204632303
+    },
+    {
+      "start": 2430.9,
+      "end": 2437.3799999999997,
+      "text": "fate to have fallen into this medical student's hands on that particular day. We are blessed to be in this",
+      "speaker": null,
+      "confidence": -0.1313959204632303
+    },
+    {
+      "start": 2438.1,
+      "end": 2450.1,
+      "text": "profession. Data of event 2012. Three teens and a miraculous machine. Mary Catherine Finn ring",
+      "speaker": null,
+      "confidence": -0.39226515028211806
+    },
+    {
+      "start": 2450.1,
+      "end": 2463.7000000000003,
+      "text": "RN MSN PNPC Bruce Ring MD. After the devastating 2010 earthquake in Haiti, medical teams from",
+      "speaker": null,
+      "confidence": -0.39226515028211806
+    },
+    {
+      "start": 2463.7799999999997,
+      "end": 2470.8199999999997,
+      "text": "around the world mobilized to provide urgent aid. In the years since, recovery has been",
+      "speaker": null,
+      "confidence": -0.11798773493085589
+    },
+    {
+      "start": 2470.8199999999997,
+      "end": 2478.02,
+      "text": "glacially slow and medical teams have continued on missions to the battered country. We have been",
+      "speaker": null,
+      "confidence": -0.11798773493085589
+    },
+    {
+      "start": 2478.02,
+      "end": 2485.2999999999997,
+      "text": "privileged to be among those who have made repeated visits. Our work has been focused in a rural",
+      "speaker": null,
+      "confidence": -0.11798773493085589
+    },
+    {
+      "start": 2485.2999999999997,
+      "end": 2492.74,
+      "text": "mountain village one hour from Port of Prince, where a tiny clinic stands overwhelmed by the needs",
+      "speaker": null,
+      "confidence": -0.11798773493085589
+    },
+    {
+      "start": 2492.8199999999997,
+      "end": 2500.74,
+      "text": "of the impoverished residents. The village had no running water until 2012. Medical supplies are",
+      "speaker": null,
+      "confidence": -0.09992607530341091
+    },
+    {
+      "start": 2500.74,
+      "end": 2506.9799999999996,
+      "text": "limited to what we can fly in from the states, which we gather by soliciting donations of medicines",
+      "speaker": null,
+      "confidence": -0.09992607530341091
+    },
+    {
+      "start": 2506.9799999999996,
+      "end": 2515.3799999999997,
+      "text": "and equipment prior to each trip. Typically, each mission is staffed by two medical personnel and",
+      "speaker": null,
+      "confidence": -0.09992607530341091
+    },
+    {
+      "start": 2515.3799999999997,
+      "end": 2520.66,
+      "text": "several non-medical folks, sometimes including teenagers volunteering through their school.",
+      "speaker": null,
+      "confidence": -0.09992607530341091
+    },
+    {
+      "start": 2521.62,
+      "end": 2529.22,
+      "text": "There is no computer access in this village and in fact, electricity is only intermittent",
+      "speaker": null,
+      "confidence": -0.12981057936145413
+    },
+    {
+      "start": 2529.22,
+      "end": 2535.7,
+      "text": "as is true almost everywhere in Haiti. As only the most basic lab tests can be performed,",
+      "speaker": null,
+      "confidence": -0.12981057936145413
+    },
+    {
+      "start": 2535.7,
+      "end": 2543.06,
+      "text": "such as a simple blood count and a few others, care is delivered mostly based on the practitioners",
+      "speaker": null,
+      "confidence": -0.12981057936145413
+    },
+    {
+      "start": 2543.14,
+      "end": 2553.38,
+      "text": "diagnostic skills. An electrocardiograph EKG machine for testing heart function was desperately needed",
+      "speaker": null,
+      "confidence": -0.16444670264400654
+    },
+    {
+      "start": 2553.38,
+      "end": 2562.42,
+      "text": "in that clinic. Teen number one, the robotics techie. On this particular trip, the team was",
+      "speaker": null,
+      "confidence": -0.16444670264400654
+    },
+    {
+      "start": 2562.42,
+      "end": 2568.82,
+      "text": "excited to have procured a donated EKG machine to bring along with them for the clinic. The",
+      "speaker": null,
+      "confidence": -0.16444670264400654
+    },
+    {
+      "start": 2568.82,
+      "end": 2574.02,
+      "text": "excitement was short-lived, however, when they arrived with the EKG machine in the clinic,",
+      "speaker": null,
+      "confidence": -0.08648675680160522
+    },
+    {
+      "start": 2574.02,
+      "end": 2580.5800000000004,
+      "text": "only to discover the machine was broken. One of the volunteers on that trip was a student named",
+      "speaker": null,
+      "confidence": -0.08648675680160522
+    },
+    {
+      "start": 2580.5800000000004,
+      "end": 2586.98,
+      "text": "Daniel, who was a member of the robotics club at his high school. Daniel suggested he and his",
+      "speaker": null,
+      "confidence": -0.08648675680160522
+    },
+    {
+      "start": 2586.98,
+      "end": 2593.38,
+      "text": "fellow club members might be able to repair the machine. So arrangements were made to bring it back",
+      "speaker": null,
+      "confidence": -0.08648675680160522
+    },
+    {
+      "start": 2593.38,
+      "end": 2600.26,
+      "text": "to the states with the team. Sure enough, these tech savvy high schoolers who had never before",
+      "speaker": null,
+      "confidence": -0.10751644543239049
+    },
+    {
+      "start": 2600.26,
+      "end": 2607.3,
+      "text": "worked with an EKG machine or other medical equipment got it up and running again in time for the",
+      "speaker": null,
+      "confidence": -0.10751644543239049
+    },
+    {
+      "start": 2607.3,
+      "end": 2617.38,
+      "text": "next trip to Haiti. Team number two, the basketball star. On the next trip, the two medical team",
+      "speaker": null,
+      "confidence": -0.10751644543239049
+    },
+    {
+      "start": 2617.38,
+      "end": 2624.7400000000002,
+      "text": "members were a cardiologist, heart specialist, and an internist, general internal medicine doctor.",
+      "speaker": null,
+      "confidence": -0.17197690984254244
+    },
+    {
+      "start": 2625.38,
+      "end": 2632.26,
+      "text": "They brought the usual paparee of donated supplies, along with the now refurbished EKG machine,",
+      "speaker": null,
+      "confidence": -0.17197690984254244
+    },
+    {
+      "start": 2632.26,
+      "end": 2639.2200000000003,
+      "text": "courtesy of Daniel and the robotics club. Although Daniel was not on this trip, the cardiologist's",
+      "speaker": null,
+      "confidence": -0.17197690984254244
+    },
+    {
+      "start": 2639.2200000000003,
+      "end": 2646.02,
+      "text": "16-year-old son, Trevor, was one of the volunteers. Tall, handsome, and athletic,",
+      "speaker": null,
+      "confidence": -0.17197690984254244
+    },
+    {
+      "start": 2646.18,
+      "end": 2652.5,
+      "text": "Trevor was a star on his school's basketball team. The cardiologist's participation on the trip",
+      "speaker": null,
+      "confidence": -0.10308093440775969
+    },
+    {
+      "start": 2652.5,
+      "end": 2658.5,
+      "text": "as well as his sons was something of a fluke. At home, the cardiologist had gone to watch one",
+      "speaker": null,
+      "confidence": -0.10308093440775969
+    },
+    {
+      "start": 2658.5,
+      "end": 2664.1,
+      "text": "of Trevor's basketball games, but there was a mix-up in the schedule and Dad went to the wrong",
+      "speaker": null,
+      "confidence": -0.10308093440775969
+    },
+    {
+      "start": 2664.1,
+      "end": 2670.98,
+      "text": "game. At that game, he ran into the aforementioned internist, who had been on these Haiti trips in the",
+      "speaker": null,
+      "confidence": -0.10308093440775969
+    },
+    {
+      "start": 2670.98,
+      "end": 2678.02,
+      "text": "past. The internist told the cardiologist about the missions, sparking the cardiologists' interest",
+      "speaker": null,
+      "confidence": -0.09499637285868327
+    },
+    {
+      "start": 2678.02,
+      "end": 2684.5,
+      "text": "and prompting him to make the next trip and bring his son. The internists' teenage son would",
+      "speaker": null,
+      "confidence": -0.09499637285868327
+    },
+    {
+      "start": 2684.5,
+      "end": 2691.62,
+      "text": "also be going on the trip. Shortly after arrival, the physicians on the team were anxious to test",
+      "speaker": null,
+      "confidence": -0.09499637285868327
+    },
+    {
+      "start": 2691.62,
+      "end": 2698.66,
+      "text": "the EKG machine to see if it still worked after the arduous trip to the remote clinic. It wasn't as",
+      "speaker": null,
+      "confidence": -0.09499637285868327
+    },
+    {
+      "start": 2698.74,
+      "end": 2704.18,
+      "text": "easy as they'd hoped, though, because although they had a machine now, they realized they didn't",
+      "speaker": null,
+      "confidence": -0.0877367931863536
+    },
+    {
+      "start": 2704.18,
+      "end": 2710.8199999999997,
+      "text": "have the lead wires necessary to attach the machine to a patient. They were about to give up on having",
+      "speaker": null,
+      "confidence": -0.0877367931863536
+    },
+    {
+      "start": 2710.8199999999997,
+      "end": 2718.18,
+      "text": "a functioning EKG machine that trip, but thanks to the industrious and determined efforts of a nurse",
+      "speaker": null,
+      "confidence": -0.0877367931863536
+    },
+    {
+      "start": 2718.18,
+      "end": 2724.1,
+      "text": "also on the volunteer team from the US, they were able to find the lead wires they needed.",
+      "speaker": null,
+      "confidence": -0.0877367931863536
+    },
+    {
+      "start": 2724.8199999999997,
+      "end": 2731.7,
+      "text": "The two teenage boys, Trevor and the son of the internist were standing next to each other in",
+      "speaker": null,
+      "confidence": -0.1366681945457887
+    },
+    {
+      "start": 2731.7,
+      "end": 2736.5,
+      "text": "the clinic when their physician fathers wanted to try out the machine for the first time.",
+      "speaker": null,
+      "confidence": -0.1366681945457887
+    },
+    {
+      "start": 2737.2999999999997,
+      "end": 2744.18,
+      "text": "Neither boy was much interested in being the first Guinea pig volunteer, but the cardiologist insisted",
+      "speaker": null,
+      "confidence": -0.1366681945457887
+    },
+    {
+      "start": 2744.18,
+      "end": 2751.2999999999997,
+      "text": "it be his son, so as not to impose on his colleague's son. They clipped the standard 12 lead wires",
+      "speaker": null,
+      "confidence": -0.1366681945457887
+    },
+    {
+      "start": 2751.3,
+      "end": 2757.46,
+      "text": "to electrodes placed on Trevor's chest and turned on the machine. Indeed, it worked.",
+      "speaker": null,
+      "confidence": -0.11205485661824545
+    },
+    {
+      "start": 2758.1800000000003,
+      "end": 2764.1000000000004,
+      "text": "But as soon as the strip of paper with the test results came out of the machine, a collective gasp",
+      "speaker": null,
+      "confidence": -0.11205485661824545
+    },
+    {
+      "start": 2764.1000000000004,
+      "end": 2772.82,
+      "text": "filled the room. What they saw on the EKG test on this seemingly healthy young man was devastating.",
+      "speaker": null,
+      "confidence": -0.11205485661824545
+    },
+    {
+      "start": 2772.82,
+      "end": 2780.9,
+      "text": "This strapping, athletic teen had a potentially lethal heart defect. This was the very beginning of",
+      "speaker": null,
+      "confidence": -0.11205485661824545
+    },
+    {
+      "start": 2780.9,
+      "end": 2787.38,
+      "text": "the trip, but his dad, the cardiologist, knew he had to get Trevor to a major medical facility.",
+      "speaker": null,
+      "confidence": -0.10464443943717262
+    },
+    {
+      "start": 2787.94,
+      "end": 2793.7000000000003,
+      "text": "They carefully observed him until the first opportunity to return to the states when he was admitted",
+      "speaker": null,
+      "confidence": -0.10464443943717262
+    },
+    {
+      "start": 2793.7000000000003,
+      "end": 2799.46,
+      "text": "to a premier medical center. He was evaluated by the heart surgeon there, who told the family",
+      "speaker": null,
+      "confidence": -0.10464443943717262
+    },
+    {
+      "start": 2799.46,
+      "end": 2805.62,
+      "text": "the boy needed urgent, open heart surgery to correct a life-threatening heart defect,",
+      "speaker": null,
+      "confidence": -0.10464443943717262
+    },
+    {
+      "start": 2805.62,
+      "end": 2812.2599999999998,
+      "text": "probably present since birth, but not detected until the serendipitous testing in this remote",
+      "speaker": null,
+      "confidence": -0.16786218944348788
+    },
+    {
+      "start": 2812.2599999999998,
+      "end": 2820.2599999999998,
+      "text": "Haitian village with a patched up EKG machine. The surgery was successful, and Trevor went on to",
+      "speaker": null,
+      "confidence": -0.16786218944348788
+    },
+    {
+      "start": 2820.2599999999998,
+      "end": 2824.5,
+      "text": "become a nationally recognized high school basketball player.",
+      "speaker": null,
+      "confidence": -0.16786218944348788
+    },
+    {
+      "start": 2825.38,
+      "end": 2830.26,
+      "text": "10. Number 3 The Malnourished Orphan",
+      "speaker": null,
+      "confidence": -0.2178977921951649
+    },
+    {
+      "start": 2831.22,
+      "end": 2838.02,
+      "text": "A few weeks after Trevor's life-saving experience at the clinic, a 14-year-old girl named",
+      "speaker": null,
+      "confidence": -0.2178977921951649
+    },
+    {
+      "start": 2838.02,
+      "end": 2845.3,
+      "text": "Betayin was brought to the same clinic by her aunt to see the current medical team of which I was",
+      "speaker": null,
+      "confidence": -0.2178977921951649
+    },
+    {
+      "start": 2845.3,
+      "end": 2851.94,
+      "text": "apart. As a pediatric specialist, I was the designated caregiver for most of the kids we saw",
+      "speaker": null,
+      "confidence": -0.2178977921951649
+    },
+    {
+      "start": 2851.94,
+      "end": 2859.78,
+      "text": "during my volunteer trips to this clinic in Haiti. This young girl, in tattered clothes and",
+      "speaker": null,
+      "confidence": -0.14657916444720645
+    },
+    {
+      "start": 2859.78,
+      "end": 2867.54,
+      "text": "appearing frightened, sat in my exam chair. She was extraordinarily thin and clearly malnourished.",
+      "speaker": null,
+      "confidence": -0.14657916444720645
+    },
+    {
+      "start": 2868.82,
+      "end": 2875.94,
+      "text": "Even more urgently, Betayin had such severe difficulty breathing, she could not complete a sentence",
+      "speaker": null,
+      "confidence": -0.14657916444720645
+    },
+    {
+      "start": 2875.94,
+      "end": 2882.1,
+      "text": "without gasping for air. I listened to her chest with my stethoscope and heard the loudest",
+      "speaker": null,
+      "confidence": -0.08653438484275734
+    },
+    {
+      "start": 2882.1,
+      "end": 2888.18,
+      "text": "heart murmur I can ever remember hearing. A heart murmur is the sound blood mix when",
+      "speaker": null,
+      "confidence": -0.08653438484275734
+    },
+    {
+      "start": 2888.18,
+      "end": 2895.3,
+      "text": "flowing through abnormal compartments or valves in the heart. I then knew she had heart disease,",
+      "speaker": null,
+      "confidence": -0.08653438484275734
+    },
+    {
+      "start": 2895.3,
+      "end": 2902.34,
+      "text": "but did not know what type. Our EKG machine, the same machine that had been repaired by Daniel,",
+      "speaker": null,
+      "confidence": -0.08653438484275734
+    },
+    {
+      "start": 2902.42,
+      "end": 2910.1800000000003,
+      "text": "our robotics club volunteer, and the same machine that saved the life of Trevor, our star basketball",
+      "speaker": null,
+      "confidence": -0.11072127373663934
+    },
+    {
+      "start": 2910.1800000000003,
+      "end": 2917.6200000000003,
+      "text": "volunteer, confirmed our suspicions of severe heart disease as the cause of Betayin's breathing",
+      "speaker": null,
+      "confidence": -0.11072127373663934
+    },
+    {
+      "start": 2917.6200000000003,
+      "end": 2925.06,
+      "text": "distress. At this point, we suspected she had rheumatic heart disease, a dread complication of a",
+      "speaker": null,
+      "confidence": -0.11072127373663934
+    },
+    {
+      "start": 2925.06,
+      "end": 2931.7000000000003,
+      "text": "childhood strep infection, usually strep throat. rheumatic heart disease is rarely seen in the",
+      "speaker": null,
+      "confidence": -0.11072127373663934
+    },
+    {
+      "start": 2931.7799999999997,
+      "end": 2938.3399999999997,
+      "text": "United States any longer because of timely use of antibiotics for strep infections, but in the developing",
+      "speaker": null,
+      "confidence": -0.117485011325163
+    },
+    {
+      "start": 2938.3399999999997,
+      "end": 2946.1,
+      "text": "world and impoverished communities rheumatic heart disease remains a significant and life-threatening",
+      "speaker": null,
+      "confidence": -0.117485011325163
+    },
+    {
+      "start": 2946.1,
+      "end": 2954.2599999999998,
+      "text": "problem. Betayin needed surgery if she had any hope of surviving, and surgery was an impossibility",
+      "speaker": null,
+      "confidence": -0.117485011325163
+    },
+    {
+      "start": 2954.26,
+      "end": 2961.5400000000004,
+      "text": "in this setting. As if that wasn't enough, Betayin's aunt announced that because of her own",
+      "speaker": null,
+      "confidence": -0.05810769231695878
+    },
+    {
+      "start": 2961.5400000000004,
+      "end": 2968.26,
+      "text": "dire poverty, she could no longer care for the child. We learned that the girl's mother had died",
+      "speaker": null,
+      "confidence": -0.05810769231695878
+    },
+    {
+      "start": 2968.26,
+      "end": 2974.7400000000002,
+      "text": "after which her aunt took over her care. The child's father was never involved. The aunt had tried",
+      "speaker": null,
+      "confidence": -0.05810769231695878
+    },
+    {
+      "start": 2974.7400000000002,
+      "end": 2980.1800000000003,
+      "text": "her best, but was now giving up for the sake of the girl who needed more than the aunt could",
+      "speaker": null,
+      "confidence": -0.05810769231695878
+    },
+    {
+      "start": 2980.18,
+      "end": 2988.1,
+      "text": "possibly provide. Betayin's profound malnutrition was testimony to the aunt's desperate situation.",
+      "speaker": null,
+      "confidence": -0.07527790176734496
+    },
+    {
+      "start": 2988.8999999999996,
+      "end": 2995.7799999999997,
+      "text": "As the aunt walked away from her niece forever, I left the examining room in tears for what this",
+      "speaker": null,
+      "confidence": -0.07527790176734496
+    },
+    {
+      "start": 2995.7799999999997,
+      "end": 3002.74,
+      "text": "child was going through, trying to pull myself together for what we next needed to do. Betayin",
+      "speaker": null,
+      "confidence": -0.07527790176734496
+    },
+    {
+      "start": 3002.74,
+      "end": 3008.58,
+      "text": "would surely die of malnutrition if the profound breathing distress from her heart disease didn't",
+      "speaker": null,
+      "confidence": -0.07527790176734496
+    },
+    {
+      "start": 3008.66,
+      "end": 3017.54,
+      "text": "kill her first. Struggling for breath, Betayin walked with us a mile to a nearby orphanage,",
+      "speaker": null,
+      "confidence": -0.09852529608685037
+    },
+    {
+      "start": 3017.54,
+      "end": 3024.18,
+      "text": "where we begged them to take the girl into their already overcrowded and overwhelmed facility.",
+      "speaker": null,
+      "confidence": -0.09852529608685037
+    },
+    {
+      "start": 3024.9,
+      "end": 3031.62,
+      "text": "The orphanage had no medicines, but agreed to provide the girl with food and shelter to the best",
+      "speaker": null,
+      "confidence": -0.09852529608685037
+    },
+    {
+      "start": 3031.62,
+      "end": 3039.46,
+      "text": "of their ability. I left, feeling overwhelmed with sadness, fearing I would never see her again,",
+      "speaker": null,
+      "confidence": -0.13724576974216895
+    },
+    {
+      "start": 3040.2599999999998,
+      "end": 3045.94,
+      "text": "with all our good intentions. There was nothing more we could do for this poor child.",
+      "speaker": null,
+      "confidence": -0.13724576974216895
+    },
+    {
+      "start": 3047.94,
+      "end": 3053.38,
+      "text": "Post script. But the story didn't end there for our teens.",
+      "speaker": null,
+      "confidence": -0.13724576974216895
+    },
+    {
+      "start": 3054.1,
+      "end": 3059.22,
+      "text": "Through his dad, the cardiologist who was now part of the medical team's",
+      "speaker": null,
+      "confidence": -0.13724576974216895
+    },
+    {
+      "start": 3059.22,
+      "end": 3067.14,
+      "text": "serving the Haiti clinic, Trevor heard of Betayin's grave situation. Having himself been saved",
+      "speaker": null,
+      "confidence": -0.10693624886599454
+    },
+    {
+      "start": 3067.14,
+      "end": 3074.4199999999996,
+      "text": "by the clinic and its valiant patched up little EKG machine, he was tormented to think that it was",
+      "speaker": null,
+      "confidence": -0.10693624886599454
+    },
+    {
+      "start": 3074.4199999999996,
+      "end": 3080.74,
+      "text": "only because of his good fortune, living in the United States and being able to afford the best",
+      "speaker": null,
+      "confidence": -0.10693624886599454
+    },
+    {
+      "start": 3080.74,
+      "end": 3085.8599999999997,
+      "text": "medical care in the world that he would survive and Betayin would not.",
+      "speaker": null,
+      "confidence": -0.10693624886599454
+    },
+    {
+      "start": 3086.82,
+      "end": 3092.1800000000003,
+      "text": "So when it came time for his hospital discharge following open heart surgery,",
+      "speaker": null,
+      "confidence": -0.13360029175167992
+    },
+    {
+      "start": 3092.1800000000003,
+      "end": 3098.1800000000003,
+      "text": "Trevor's surgeon came in to say goodbye and asked if there was anything else the boy needed",
+      "speaker": null,
+      "confidence": -0.13360029175167992
+    },
+    {
+      "start": 3098.1800000000003,
+      "end": 3106.1,
+      "text": "before going home. Yes, there was, he said. Trevor told the surgeon about Betayin",
+      "speaker": null,
+      "confidence": -0.13360029175167992
+    },
+    {
+      "start": 3106.1,
+      "end": 3111.54,
+      "text": "and asked if he would be willing to operate on her if a way could be found to bring her to the",
+      "speaker": null,
+      "confidence": -0.13360029175167992
+    },
+    {
+      "start": 3111.54,
+      "end": 3118.66,
+      "text": "states and to this premier medical facility. Would the surgeon give Betayin the gift of life?",
+      "speaker": null,
+      "confidence": -0.14515402581956652
+    },
+    {
+      "start": 3119.22,
+      "end": 3126.74,
+      "text": "As he had for the cardiologist's son, the surgeon didn't hesitate a moment. Of course he would.",
+      "speaker": null,
+      "confidence": -0.14515402581956652
+    },
+    {
+      "start": 3128.02,
+      "end": 3135.14,
+      "text": "Turns out getting the surgeon to agree was the easy part. Betayin had no papers, no documentation",
+      "speaker": null,
+      "confidence": -0.14515402581956652
+    },
+    {
+      "start": 3135.14,
+      "end": 3141.7,
+      "text": "of who she was or where she was from and no way to leave the country. The bureaucratic Hornet's",
+      "speaker": null,
+      "confidence": -0.13970065939015355
+    },
+    {
+      "start": 3141.7,
+      "end": 3147.7799999999997,
+      "text": "nest that was then unleashed, rivaled any medical challenges we had faced in Betayin.",
+      "speaker": null,
+      "confidence": -0.13970065939015355
+    },
+    {
+      "start": 3148.3399999999997,
+      "end": 3154.66,
+      "text": "Between the governments of Haiti and the United States and even turf wars within the medical",
+      "speaker": null,
+      "confidence": -0.13970065939015355
+    },
+    {
+      "start": 3154.66,
+      "end": 3162.3399999999997,
+      "text": "community in the US, one hurdle after another seemed to doom Betayin to never leaving",
+      "speaker": null,
+      "confidence": -0.13970065939015355
+    },
+    {
+      "start": 3162.42,
+      "end": 3170.42,
+      "text": "Haiti for the lifesaving surgery awaiting her in the US. Meanwhile, in the orphanage, Betayin's",
+      "speaker": null,
+      "confidence": -0.1465985054193541
+    },
+    {
+      "start": 3170.42,
+      "end": 3176.58,
+      "text": "nutrition improved somewhat and as a result, she was in a little less breathing distress.",
+      "speaker": null,
+      "confidence": -0.1465985054193541
+    },
+    {
+      "start": 3177.7000000000003,
+      "end": 3184.34,
+      "text": "On a subsequent visit to the same rural village in Haiti, an immigration attorney and a school",
+      "speaker": null,
+      "confidence": -0.1465985054193541
+    },
+    {
+      "start": 3184.34,
+      "end": 3191.3,
+      "text": "teacher were now part of the volunteer group. They, along with the nurse practitioner clinic medical",
+      "speaker": null,
+      "confidence": -0.1465985054193541
+    },
+    {
+      "start": 3191.38,
+      "end": 3196.5800000000004,
+      "text": "director, went to plead Betayin's case at the US Embassy in Port of Prince.",
+      "speaker": null,
+      "confidence": -0.1542071160816011
+    },
+    {
+      "start": 3197.38,
+      "end": 3203.86,
+      "text": "Faced with more stonewalling, a call was finally placed to a newly elected US",
+      "speaker": null,
+      "confidence": -0.1542071160816011
+    },
+    {
+      "start": 3203.86,
+      "end": 3209.94,
+      "text": "senator from the state where the surgery would be done. With the senator's help and the tireless",
+      "speaker": null,
+      "confidence": -0.1542071160816011
+    },
+    {
+      "start": 3209.94,
+      "end": 3217.46,
+      "text": "determination of these volunteer individuals over many months, Betayin was flown to the US",
+      "speaker": null,
+      "confidence": -0.1542071160816011
+    },
+    {
+      "start": 3217.46,
+      "end": 3222.9,
+      "text": "where she, too, had open heart surgery by the same doctor who had cared for Trevor.",
+      "speaker": null,
+      "confidence": -0.09182767626605456
+    },
+    {
+      "start": 3223.7,
+      "end": 3229.06,
+      "text": "The surgeon replaced a heart valve ravaged by her romantic heart disease and the procedure",
+      "speaker": null,
+      "confidence": -0.09182767626605456
+    },
+    {
+      "start": 3229.06,
+      "end": 3235.2200000000003,
+      "text": "was a success. The heart failure that had caused her severe breathing problems was cured.",
+      "speaker": null,
+      "confidence": -0.09182767626605456
+    },
+    {
+      "start": 3236.9,
+      "end": 3243.14,
+      "text": "Following discharge from the hospital, Betayin continued her recovery for the next three months",
+      "speaker": null,
+      "confidence": -0.09182767626605456
+    },
+    {
+      "start": 3243.14,
+      "end": 3249.7,
+      "text": "in the home of another one of our medical colleagues from the Haiti missions. She returned to the",
+      "speaker": null,
+      "confidence": -0.13042535008610906
+    },
+    {
+      "start": 3249.7,
+      "end": 3258.66,
+      "text": "orphanage where we visited her on each of our subsequent trips to Haiti. Betayin, now 17 years old,",
+      "speaker": null,
+      "confidence": -0.13042535008610906
+    },
+    {
+      "start": 3258.66,
+      "end": 3266.74,
+      "text": "is healthy, well nourished, and, to our eyes, has become the queen bee of her orphanage.",
+      "speaker": null,
+      "confidence": -0.13042535008610906
+    },
+    {
+      "start": 3267.2999999999997,
+      "end": 3270.66,
+      "text": "She is very grateful for the life she has been given.",
+      "speaker": null,
+      "confidence": -0.09575782678066155
+    },
+    {
+      "start": 3272.02,
+      "end": 3281.2999999999997,
+      "text": "So, to sum up, a donated but broken EKG machine was repaired by a teenage volunteer on a medical",
+      "speaker": null,
+      "confidence": -0.09575782678066155
+    },
+    {
+      "start": 3281.2999999999997,
+      "end": 3288.5,
+      "text": "mission to Haiti. That machine returned to Haiti and diagnosed severe congenital heart disease",
+      "speaker": null,
+      "confidence": -0.09575782678066155
+    },
+    {
+      "start": 3288.5,
+      "end": 3294.18,
+      "text": "on another team volunteer who was only there because his dad had gone to the wrong basketball",
+      "speaker": null,
+      "confidence": -0.09575782678066155
+    },
+    {
+      "start": 3295.14,
+      "end": 3301.3799999999997,
+      "text": "This team had no symptoms of a heart problem, but he may well have very soon thereafter",
+      "speaker": null,
+      "confidence": -0.13411090487525576
+    },
+    {
+      "start": 3301.3799999999997,
+      "end": 3308.1,
+      "text": "become one of those tragic cases we read about. A young athlete who collapses on the playing field",
+      "speaker": null,
+      "confidence": -0.13411090487525576
+    },
+    {
+      "start": 3308.1,
+      "end": 3316.4199999999996,
+      "text": "or basketball court and cannot be resuscitated. Instead, that young athlete survived thanks to",
+      "speaker": null,
+      "confidence": -0.13411090487525576
+    },
+    {
+      "start": 3316.5,
+      "end": 3323.7000000000003,
+      "text": "major surgery and not only continued to excel in his sports career, but also paved the way for",
+      "speaker": null,
+      "confidence": -0.1290170600615352
+    },
+    {
+      "start": 3323.7000000000003,
+      "end": 3330.1800000000003,
+      "text": "life-saving surgery for another team who otherwise had no chance of survival.",
+      "speaker": null,
+      "confidence": -0.1290170600615352
+    },
+    {
+      "start": 3330.98,
+      "end": 3337.06,
+      "text": "Three teens who never met each other saved each other's lives with the help of a miraculous",
+      "speaker": null,
+      "confidence": -0.1290170600615352
+    },
+    {
+      "start": 3337.06,
+      "end": 3345.78,
+      "text": "little machine in a remote Haitian clinic. Today, the machine continues in use daily and is still",
+      "speaker": null,
+      "confidence": -0.1290170600615352
+    },
+    {
+      "start": 3345.86,
+      "end": 3348.98,
+      "text": "the only EKG machine we've ever had there.",
+      "speaker": null,
+      "confidence": -0.3486722645006682
+    },
+    {
+      "start": 3352.6600000000003,
+      "end": 3356.1000000000004,
+      "text": "Date of event January 2013",
+      "speaker": null,
+      "confidence": -0.3486722645006682
+    },
+    {
+      "start": 3357.1400000000003,
+      "end": 3358.9,
+      "text": "An Impossible Delivery",
+      "speaker": null,
+      "confidence": -0.3486722645006682
+    },
+    {
+      "start": 3359.6200000000003,
+      "end": 3364.34,
+      "text": "Amanda Yeat and Massie MD K Daniels MD",
+      "speaker": null,
+      "confidence": -0.3486722645006682
+    },
+    {
+      "start": 3366.82,
+      "end": 3371.2200000000003,
+      "text": "When Karen walked into the emergency room, she knew something was wrong.",
+      "speaker": null,
+      "confidence": -0.3486722645006682
+    },
+    {
+      "start": 3371.9399999999996,
+      "end": 3377.7,
+      "text": "Since New Year's Eve, she had felt an uncomfortable growth and had experienced some",
+      "speaker": null,
+      "confidence": -0.13161231250297734
+    },
+    {
+      "start": 3377.7,
+      "end": 3383.2999999999997,
+      "text": "light vaginal bleeding, a rare occurrence as she had not had a period in five years.",
+      "speaker": null,
+      "confidence": -0.13161231250297734
+    },
+    {
+      "start": 3384.02,
+      "end": 3390.02,
+      "text": "Her first thought was that this was another episode of vaginal bleeding from her uterine fibroids",
+      "speaker": null,
+      "confidence": -0.13161231250297734
+    },
+    {
+      "start": 3390.02,
+      "end": 3395.06,
+      "text": "to add to her long list of previous emergency room visits for the same problem.",
+      "speaker": null,
+      "confidence": -0.13161231250297734
+    },
+    {
+      "start": 3395.7,
+      "end": 3402.42,
+      "text": "Yudarin fibroids are benign tumors of the uterus that can cause heavy and prolonged",
+      "speaker": null,
+      "confidence": -0.14252920035856315
+    },
+    {
+      "start": 3402.42,
+      "end": 3410.34,
+      "text": "menstrual bleeding with sometimes serious consequences. With this episode, as with some of her previous ones,",
+      "speaker": null,
+      "confidence": -0.14252920035856315
+    },
+    {
+      "start": 3410.9,
+      "end": 3414.9,
+      "text": "her bleeding had gotten so heavy she could no longer manage it at home.",
+      "speaker": null,
+      "confidence": -0.14252920035856315
+    },
+    {
+      "start": 3415.62,
+      "end": 3422.34,
+      "text": "A tall, fit woman of 40, Karen had undergone numerous treatments for her condition,",
+      "speaker": null,
+      "confidence": -0.14252920035856315
+    },
+    {
+      "start": 3422.42,
+      "end": 3429.78,
+      "text": "including surgical removal and a procedure known as uterine artery embolization, intended to cut off",
+      "speaker": null,
+      "confidence": -0.1615634023407359
+    },
+    {
+      "start": 3429.78,
+      "end": 3436.1800000000003,
+      "text": "the blood supply to the fibroids. She was unsure what to attribute this bleeding episode to,",
+      "speaker": null,
+      "confidence": -0.1615634023407359
+    },
+    {
+      "start": 3436.82,
+      "end": 3441.06,
+      "text": "as she had only rare spotting in the years following the procedure.",
+      "speaker": null,
+      "confidence": -0.1615634023407359
+    },
+    {
+      "start": 3442.9,
+      "end": 3448.42,
+      "text": "Karen and her husband had been told that the lifesaving procedures to decrease the bleeding from",
+      "speaker": null,
+      "confidence": -0.1615634023407359
+    },
+    {
+      "start": 3448.5,
+      "end": 3454.34,
+      "text": "her fibroids had likely rendered her infertile. While they had wanted children,",
+      "speaker": null,
+      "confidence": -0.08552109627496629
+    },
+    {
+      "start": 3454.34,
+      "end": 3459.7000000000003,
+      "text": "they had made the decision to save Karen's life and had shifted the way they envisioned",
+      "speaker": null,
+      "confidence": -0.08552109627496629
+    },
+    {
+      "start": 3459.7000000000003,
+      "end": 3466.9,
+      "text": "their family. Waiting patiently on her gurney for an ultrasound, she tried to quiet the",
+      "speaker": null,
+      "confidence": -0.08552109627496629
+    },
+    {
+      "start": 3466.9,
+      "end": 3473.46,
+      "text": "nagging since that something was different this time. She lay on her back in the dimly lit room",
+      "speaker": null,
+      "confidence": -0.08552109627496629
+    },
+    {
+      "start": 3473.46,
+      "end": 3479.3,
+      "text": "with her exposed belly, covered in the blob of blue gel used for the ultrasound test.",
+      "speaker": null,
+      "confidence": -0.14831651400213372
+    },
+    {
+      "start": 3480.18,
+      "end": 3486.82,
+      "text": "A quiet fell over the room, when the tech placed the probe over her abdomen to reveal not",
+      "speaker": null,
+      "confidence": -0.14831651400213372
+    },
+    {
+      "start": 3486.82,
+      "end": 3498.42,
+      "text": "fibroids, but a fetus. It moved. It's heart beat. It was a female, and as it turned out,",
+      "speaker": null,
+      "confidence": -0.14831651400213372
+    },
+    {
+      "start": 3498.42,
+      "end": 3506.1800000000003,
+      "text": "had been growing inside Karen for almost seven months. As the ultrasound continued,",
+      "speaker": null,
+      "confidence": -0.12905097913138475
+    },
+    {
+      "start": 3506.1800000000003,
+      "end": 3512.42,
+      "text": "the apparent cause of her bleeding was revealed. A placenta Privia, an abnormally",
+      "speaker": null,
+      "confidence": -0.12905097913138475
+    },
+    {
+      "start": 3512.42,
+      "end": 3519.3,
+      "text": "located placenta covering the opening to her cervix. She and her husband now took in the",
+      "speaker": null,
+      "confidence": -0.12905097913138475
+    },
+    {
+      "start": 3519.3,
+      "end": 3525.7000000000003,
+      "text": "wonderful news that they would be parents, and the terrifying news that the location of her",
+      "speaker": null,
+      "confidence": -0.12905097913138475
+    },
+    {
+      "start": 3525.7,
+      "end": 3533.9399999999996,
+      "text": "placenta posed a threat to both Karen's life and that of their growing child. Karen was quickly",
+      "speaker": null,
+      "confidence": -0.10855547948317094
+    },
+    {
+      "start": 3533.9399999999996,
+      "end": 3540.4199999999996,
+      "text": "transferred to a hospital equipped with a neonatal intensive care unit that could care for a baby,",
+      "speaker": null,
+      "confidence": -0.10855547948317094
+    },
+    {
+      "start": 3540.4199999999996,
+      "end": 3546.8199999999997,
+      "text": "and a high-risk obstetric team that could care for her. The ultrasound was repeated once she was admitted",
+      "speaker": null,
+      "confidence": -0.10855547948317094
+    },
+    {
+      "start": 3546.8199999999997,
+      "end": 3554.2599999999998,
+      "text": "to the second hospital and confirmed her seven-month pregnancy and the abnormal location of the",
+      "speaker": null,
+      "confidence": -0.10855547948317094
+    },
+    {
+      "start": 3554.42,
+      "end": 3562.0200000000004,
+      "text": "placenta. This ultrasound, however, also demonstrated an area of the placenta that appeared to be",
+      "speaker": null,
+      "confidence": -0.145410910896633
+    },
+    {
+      "start": 3562.0200000000004,
+      "end": 3568.98,
+      "text": "invading into the wall of the uterus, a very dangerous condition known as placenta Acreta.",
+      "speaker": null,
+      "confidence": -0.145410910896633
+    },
+    {
+      "start": 3568.98,
+      "end": 3575.6200000000003,
+      "text": "While a placenta Privia typically requires delivery by Caesarian section near the completion of the",
+      "speaker": null,
+      "confidence": -0.145410910896633
+    },
+    {
+      "start": 3575.6200000000003,
+      "end": 3583.3,
+      "text": "pregnancy, as long as bleeding can be controlled prior to that, a placenta Acreta typically requires",
+      "speaker": null,
+      "confidence": -0.145410910896633
+    },
+    {
+      "start": 3583.38,
+      "end": 3590.6600000000003,
+      "text": "immediate delivery by Caesarian section followed by a historicity, complete removal of the uterus.",
+      "speaker": null,
+      "confidence": -0.16123030219279544
+    },
+    {
+      "start": 3591.38,
+      "end": 3599.0600000000004,
+      "text": "Thankfully, Karen's bleeding stopped and she had a few days to absorb some of this life-changing",
+      "speaker": null,
+      "confidence": -0.16123030219279544
+    },
+    {
+      "start": 3599.0600000000004,
+      "end": 3606.98,
+      "text": "information. I was in my second year as a resident on the high-risk obstetrics service and had the",
+      "speaker": null,
+      "confidence": -0.16123030219279544
+    },
+    {
+      "start": 3606.98,
+      "end": 3614.02,
+      "text": "pleasure of seeing Karen and her husband daily on rounds. I watched, as they gracefully came to",
+      "speaker": null,
+      "confidence": -0.11948411031202837
+    },
+    {
+      "start": 3614.02,
+      "end": 3620.26,
+      "text": "terms with the news of her pregnancy, along with the potentially life-threatening complications.",
+      "speaker": null,
+      "confidence": -0.11948411031202837
+    },
+    {
+      "start": 3621.06,
+      "end": 3626.26,
+      "text": "Karen was a vivacious woman who would have much preferred being on a hiking trail,",
+      "speaker": null,
+      "confidence": -0.11948411031202837
+    },
+    {
+      "start": 3626.26,
+      "end": 3634.18,
+      "text": "then in a hospital, and she earned to return to her home and friends. She walked the halls every day",
+      "speaker": null,
+      "confidence": -0.11948411031202837
+    },
+    {
+      "start": 3634.18,
+      "end": 3640.98,
+      "text": "to get out of her room and developed some semblance of normalcy. I would visit with Karen and her",
+      "speaker": null,
+      "confidence": -0.09985954562822978
+    },
+    {
+      "start": 3640.98,
+      "end": 3647.2999999999997,
+      "text": "husband on these walks and listen to stories of their community, banding together to get their home",
+      "speaker": null,
+      "confidence": -0.09985954562822978
+    },
+    {
+      "start": 3647.2999999999997,
+      "end": 3653.7,
+      "text": "ready for their baby. They shared with me that their little girl would be named after Karen's late",
+      "speaker": null,
+      "confidence": -0.09985954562822978
+    },
+    {
+      "start": 3653.7,
+      "end": 3660.8199999999997,
+      "text": "mother-in-law. The baby was becoming more real by the day, and the team could tell these two would be",
+      "speaker": null,
+      "confidence": -0.09985954562822978
+    },
+    {
+      "start": 3660.82,
+      "end": 3668.26,
+      "text": "incredible parents. We hoped, though, that we would all have a chance to wait a few weeks to meet",
+      "speaker": null,
+      "confidence": -0.12205155690511067
+    },
+    {
+      "start": 3668.26,
+      "end": 3673.94,
+      "text": "their little girl who needed more time to grow and develop inside her mother.",
+      "speaker": null,
+      "confidence": -0.12205155690511067
+    },
+    {
+      "start": 3676.1000000000004,
+      "end": 3681.7000000000003,
+      "text": "After two relatively quiet weeks in the hospital where she was carefully being monitored,",
+      "speaker": null,
+      "confidence": -0.12205155690511067
+    },
+    {
+      "start": 3682.34,
+      "end": 3690.26,
+      "text": "Karen developed sudden excruciating abdominal pain and contractions. She was rushed to the ultrasound",
+      "speaker": null,
+      "confidence": -0.12205155690511067
+    },
+    {
+      "start": 3690.34,
+      "end": 3697.38,
+      "text": "suite for evaluation where, to the shock of everyone in the room. Her fetus was noted to be freely",
+      "speaker": null,
+      "confidence": -0.12516673860095795
+    },
+    {
+      "start": 3697.38,
+      "end": 3704.5800000000004,
+      "text": "floating outside of her uterus, in her abdomen, which was full of what was likely, amniotic fluid.",
+      "speaker": null,
+      "confidence": -0.12516673860095795
+    },
+    {
+      "start": 3705.1400000000003,
+      "end": 3712.42,
+      "text": "Her uterus had ruptured, expelling the baby, and now her baby was at imminent risk of separation",
+      "speaker": null,
+      "confidence": -0.12516673860095795
+    },
+    {
+      "start": 3712.42,
+      "end": 3719.46,
+      "text": "from its uterine lifeline. The fetus and umbilical cord would likely tear away from the uterus at",
+      "speaker": null,
+      "confidence": -0.12516673860095795
+    },
+    {
+      "start": 3719.54,
+      "end": 3725.94,
+      "text": "any moment, without immediate delivery. The infant could die from lack of oxygen,",
+      "speaker": null,
+      "confidence": -0.12810911814371745
+    },
+    {
+      "start": 3725.94,
+      "end": 3728.66,
+      "text": "and Karen could die from massive bleeding.",
+      "speaker": null,
+      "confidence": -0.12810911814371745
+    },
+    {
+      "start": 3730.18,
+      "end": 3736.34,
+      "text": "Minutes after receiving this catastrophic news, the team was wheeling Karen from the ultrasound suite",
+      "speaker": null,
+      "confidence": -0.12810911814371745
+    },
+    {
+      "start": 3736.34,
+      "end": 3744.26,
+      "text": "to the operating room. My heart pounded as I held her hand and tried to reassure her and her husband",
+      "speaker": null,
+      "confidence": -0.12810911814371745
+    },
+    {
+      "start": 3744.26,
+      "end": 3748.5800000000004,
+      "text": "that we would do everything we could to save Karen and their infant.",
+      "speaker": null,
+      "confidence": -0.14276478316757704
+    },
+    {
+      "start": 3749.5400000000004,
+      "end": 3756.98,
+      "text": "With anesthesia at the head, her nurse on the left, and me on the right, we were an unlikely",
+      "speaker": null,
+      "confidence": -0.14276478316757704
+    },
+    {
+      "start": 3756.98,
+      "end": 3763.86,
+      "text": "sight as we raced the unwieldy gurney and IV pulled down the hall. As our convoy entered the",
+      "speaker": null,
+      "confidence": -0.14276478316757704
+    },
+    {
+      "start": 3763.86,
+      "end": 3768.98,
+      "text": "doors to the operating suite, we were pointed down the hall to the room being prepared for her.",
+      "speaker": null,
+      "confidence": -0.14276478316757704
+    },
+    {
+      "start": 3769.62,
+      "end": 3776.9,
+      "text": "There was a palpable sense of urgency as word of Karen's extraordinary circumstances preceded her.",
+      "speaker": null,
+      "confidence": -0.1396191954612732
+    },
+    {
+      "start": 3778.42,
+      "end": 3785.14,
+      "text": "Karen was transferred to the operating table, as the staff got ready for an emergency surgery,",
+      "speaker": null,
+      "confidence": -0.1396191954612732
+    },
+    {
+      "start": 3785.14,
+      "end": 3789.54,
+      "text": "and the pediatric's team, ready for the arrival of her premature baby.",
+      "speaker": null,
+      "confidence": -0.1396191954612732
+    },
+    {
+      "start": 3790.42,
+      "end": 3796.7400000000002,
+      "text": "Every second counted, and the team's worked in concert to expedite this critical delivery.",
+      "speaker": null,
+      "confidence": -0.1396191954612732
+    },
+    {
+      "start": 3797.3799999999997,
+      "end": 3804.18,
+      "text": "We worked against the sickening knowledge that such a large uterine rupture was unlikely to be",
+      "speaker": null,
+      "confidence": -0.1709404569683653
+    },
+    {
+      "start": 3804.18,
+      "end": 3812.18,
+      "text": "survivalable for her baby. And even if survival unlikely are still to result in a child who was",
+      "speaker": null,
+      "confidence": -0.1709404569683653
+    },
+    {
+      "start": 3812.18,
+      "end": 3819.4599999999996,
+      "text": "neurologically intact, a baby's brain function depends on sufficient oxygen being delivered through an",
+      "speaker": null,
+      "confidence": -0.1709404569683653
+    },
+    {
+      "start": 3819.46,
+      "end": 3826.42,
+      "text": "intact and in place, a billacle cord connected to the placenta. As soon as the surgical",
+      "speaker": null,
+      "confidence": -0.11900144399598588
+    },
+    {
+      "start": 3826.42,
+      "end": 3832.26,
+      "text": "drapes were placed to frame Karen's abdomen, an incision was made from her pubic bone to beneath",
+      "speaker": null,
+      "confidence": -0.11900144399598588
+    },
+    {
+      "start": 3832.26,
+      "end": 3839.2200000000003,
+      "text": "her breasts, revealing a free floating infant with only its head remaining inside the uterus.",
+      "speaker": null,
+      "confidence": -0.11900144399598588
+    },
+    {
+      "start": 3839.86,
+      "end": 3844.98,
+      "text": "The rest of the baby's body protruded into the abdominal cavity through the massive",
+      "speaker": null,
+      "confidence": -0.11900144399598588
+    },
+    {
+      "start": 3845.46,
+      "end": 3852.42,
+      "text": "tear in the uterus. The cord was clamped and cut, and the baby girl was handed off to",
+      "speaker": null,
+      "confidence": -0.15662159762539707
+    },
+    {
+      "start": 3852.42,
+      "end": 3858.42,
+      "text": "awaiting pediatricians, floppy, but miraculously very much alive.",
+      "speaker": null,
+      "confidence": -0.15662159762539707
+    },
+    {
+      "start": 3859.94,
+      "end": 3866.5,
+      "text": "No one could believe it, but the placenta acreta, which now posed an imminent threat to Karen's life,",
+      "speaker": null,
+      "confidence": -0.15662159762539707
+    },
+    {
+      "start": 3866.5,
+      "end": 3872.5,
+      "text": "had saved her baby with its tenacious grip on the uterus in spite of the rupture.",
+      "speaker": null,
+      "confidence": -0.15662159762539707
+    },
+    {
+      "start": 3872.98,
+      "end": 3878.5,
+      "text": "The placenta had deeply invaded the wall of the uterus, tightly anchoring itself.",
+      "speaker": null,
+      "confidence": -0.12485596070806664
+    },
+    {
+      "start": 3879.3,
+      "end": 3884.82,
+      "text": "Under just about any other circumstance with a uterine rupture of this size,",
+      "speaker": null,
+      "confidence": -0.12485596070806664
+    },
+    {
+      "start": 3884.82,
+      "end": 3890.18,
+      "text": "the placenta would have ripped completely away from the uterus, leaving the fetus floating",
+      "speaker": null,
+      "confidence": -0.12485596070806664
+    },
+    {
+      "start": 3890.18,
+      "end": 3897.94,
+      "text": "helplessly in the abdominal cavity without blood supply or oxygen. Invasion of the placenta into",
+      "speaker": null,
+      "confidence": -0.12485596070806664
+    },
+    {
+      "start": 3897.94,
+      "end": 3905.2200000000003,
+      "text": "the uterus is a dreaded obstetric complication, one typically seen with prior cesarian section scars.",
+      "speaker": null,
+      "confidence": -0.14767527836625294
+    },
+    {
+      "start": 3905.94,
+      "end": 3912.82,
+      "text": "It is associated with massive blood loss, and usually requires removal of the uterus with the",
+      "speaker": null,
+      "confidence": -0.14767527836625294
+    },
+    {
+      "start": 3912.82,
+      "end": 3920.42,
+      "text": "placenta after delivery of the infant to save the mother's life. In Karen's case, she had no",
+      "speaker": null,
+      "confidence": -0.14767527836625294
+    },
+    {
+      "start": 3920.42,
+      "end": 3927.54,
+      "text": "cesarian scar on her uterus, only the procedures to remove her fibroids and decrease blood supply.",
+      "speaker": null,
+      "confidence": -0.14767527836625294
+    },
+    {
+      "start": 3928.26,
+      "end": 3935.62,
+      "text": "The likelihood of her having a placenta acreta was low, and in this case, this dangerous abnormal",
+      "speaker": null,
+      "confidence": -0.12463654262918822
+    },
+    {
+      "start": 3935.62,
+      "end": 3944.02,
+      "text": "placental growth was the only thing that saved her infant's life. The baby was, as it turned out,",
+      "speaker": null,
+      "confidence": -0.12463654262918822
+    },
+    {
+      "start": 3944.02,
+      "end": 3951.62,
+      "text": "saved by the very placental abnormality that initially announced her presence and put her mother's",
+      "speaker": null,
+      "confidence": -0.12463654262918822
+    },
+    {
+      "start": 3951.7,
+      "end": 3958.66,
+      "text": "life at risk. One life-threatening complication of pregnancy, the placenta acreta,",
+      "speaker": null,
+      "confidence": -0.17096420288085937
+    },
+    {
+      "start": 3959.06,
+      "end": 3966.5,
+      "text": "rescued both mother and baby from another life-threatening complication of pregnancy, a ruptured uterus.",
+      "speaker": null,
+      "confidence": -0.17096420288085937
+    },
+    {
+      "start": 3968.1,
+      "end": 3976.1,
+      "text": "Incredibly, Karen underwent an uncomplicated historicity to remove both her uterus and the invasive",
+      "speaker": null,
+      "confidence": -0.17096420288085937
+    },
+    {
+      "start": 3976.18,
+      "end": 3984.98,
+      "text": "placenta. In spite of massive blood loss, she was moved from the intensive care unit to the regular postpartum",
+      "speaker": null,
+      "confidence": -0.10252753349199686
+    },
+    {
+      "start": 3984.98,
+      "end": 3993.14,
+      "text": "floor the day after her surgery. Now, more than a year and a half later, Karen is completely recovered",
+      "speaker": null,
+      "confidence": -0.10252753349199686
+    },
+    {
+      "start": 3993.14,
+      "end": 4002.18,
+      "text": "from her ordeal, and joyously watching her absolutely perfect baby girl thrive, as she discovers",
+      "speaker": null,
+      "confidence": -0.10252753349199686
+    },
+    {
+      "start": 4002.2599999999998,
+      "end": 4010.66,
+      "text": "the world around her. Periodically, Karen will send pictures of her miracle baby. They serve as",
+      "speaker": null,
+      "confidence": -0.21721071096567007
+    },
+    {
+      "start": 4010.66,
+      "end": 4018.1,
+      "text": "moving reminders that sometimes everything conspires to make the impossible possible.",
+      "speaker": null,
+      "confidence": -0.21721071096567007
+    },
+    {
+      "start": 4021.06,
+      "end": 4029.14,
+      "text": "Date of event, early 2000s, exploding blood cells, fill up L. Glick, MD, MBA.",
+      "speaker": null,
+      "confidence": -0.21721071096567007
+    },
+    {
+      "start": 4029.2999999999997,
+      "end": 4036.5,
+      "text": "A 14-year-old boy from a dairy farm in the rural part of the northeast was admitted to our intensive",
+      "speaker": null,
+      "confidence": -0.20952064760269656
+    },
+    {
+      "start": 4036.5,
+      "end": 4043.3799999999997,
+      "text": "care unit, ICU, with a serious condition called hemolytic uremic syndrome, H.U.S.",
+      "speaker": null,
+      "confidence": -0.20952064760269656
+    },
+    {
+      "start": 4044.18,
+      "end": 4050.02,
+      "text": "This illness is usually caused by certain types of bacteria and food, but has also been linked to",
+      "speaker": null,
+      "confidence": -0.20952064760269656
+    },
+    {
+      "start": 4050.02,
+      "end": 4055.22,
+      "text": "swimming and contaminated lake water, which was the suspected source in this child's case.",
+      "speaker": null,
+      "confidence": -0.20952064760269656
+    },
+    {
+      "start": 4056.1,
+      "end": 4062.1,
+      "text": "H.U.S. begins with the gradual bursting of red blood cells causing anemia. The debris from",
+      "speaker": null,
+      "confidence": -0.08771998683611552
+    },
+    {
+      "start": 4062.1,
+      "end": 4067.3799999999997,
+      "text": "the burst cells can clog the kidneys and cause them to fail. Other organs of the body are less",
+      "speaker": null,
+      "confidence": -0.08771998683611552
+    },
+    {
+      "start": 4067.3799999999997,
+      "end": 4073.7,
+      "text": "commonly affected. The prognosis for the typical case of H.U.S. and a child is excellent.",
+      "speaker": null,
+      "confidence": -0.08771998683611552
+    },
+    {
+      "start": 4073.7,
+      "end": 4080.02,
+      "text": "However, this was in no way a typical case. This boy developed kidney failure, the most common",
+      "speaker": null,
+      "confidence": -0.08771998683611552
+    },
+    {
+      "start": 4080.02,
+      "end": 4086.18,
+      "text": "serious complication of the disease. However, he was quite stable for several days in the ICU.",
+      "speaker": null,
+      "confidence": -0.10097145547672194
+    },
+    {
+      "start": 4086.9,
+      "end": 4091.46,
+      "text": "Our surgical service was consulted because of the possible need for dialysis,",
+      "speaker": null,
+      "confidence": -0.10097145547672194
+    },
+    {
+      "start": 4091.46,
+      "end": 4097.06,
+      "text": "showed his kidney function deteriorate further. Dialysis involves hooking up a filtering machine",
+      "speaker": null,
+      "confidence": -0.10097145547672194
+    },
+    {
+      "start": 4097.06,
+      "end": 4102.26,
+      "text": "to the patient's blood vessels through a catheter tube and running the patient's entire blood",
+      "speaker": null,
+      "confidence": -0.10097145547672194
+    },
+    {
+      "start": 4102.26,
+      "end": 4108.02,
+      "text": "circulation through the machine to clear the toxins, returning clean blood back to the patient.",
+      "speaker": null,
+      "confidence": -0.10097145547672194
+    },
+    {
+      "start": 4108.900000000001,
+      "end": 4113.860000000001,
+      "text": "Removing toxins is a normal function of the kidneys, but with kidney failure,",
+      "speaker": null,
+      "confidence": -0.1243700105316785
+    },
+    {
+      "start": 4113.860000000001,
+      "end": 4118.740000000001,
+      "text": "toxins accumulate and, without dialysis, these can be very dangerous.",
+      "speaker": null,
+      "confidence": -0.1243700105316785
+    },
+    {
+      "start": 4119.620000000001,
+      "end": 4124.820000000001,
+      "text": "After another stable day, the child's kidney function gradually deteriorated further,",
+      "speaker": null,
+      "confidence": -0.1243700105316785
+    },
+    {
+      "start": 4124.820000000001,
+      "end": 4130.26,
+      "text": "and we made the decision to mobilize the surgical team and take him to the operating room at 1230",
+      "speaker": null,
+      "confidence": -0.1243700105316785
+    },
+    {
+      "start": 4130.26,
+      "end": 4136.580000000001,
+      "text": "AM, for placement of a dialysis catheter, rather than waiting until a more normal hour and risking",
+      "speaker": null,
+      "confidence": -0.1243700105316785
+    },
+    {
+      "start": 4136.66,
+      "end": 4141.86,
+      "text": "further decline in his kidney function. He remained quite stable as we rolled him in and we",
+      "speaker": null,
+      "confidence": -0.095642463833678
+    },
+    {
+      "start": 4141.86,
+      "end": 4148.34,
+      "text": "anticipated a very routine procedure. As we were obtaining consent for surgery from the parents,",
+      "speaker": null,
+      "confidence": -0.095642463833678
+    },
+    {
+      "start": 4148.34,
+      "end": 4153.62,
+      "text": "the boy's heart monitor suddenly showed that he had developed a very abnormal heartbeat pattern,",
+      "speaker": null,
+      "confidence": -0.095642463833678
+    },
+    {
+      "start": 4153.62,
+      "end": 4159.86,
+      "text": "the type caused by excessive levels of potassium in the blood. There could be only one explanation",
+      "speaker": null,
+      "confidence": -0.095642463833678
+    },
+    {
+      "start": 4159.86,
+      "end": 4166.0199999999995,
+      "text": "for such high levels of potassium so suddenly, a massive explosion of the child's red blood cells,",
+      "speaker": null,
+      "confidence": -0.095642463833678
+    },
+    {
+      "start": 4166.1,
+      "end": 4172.34,
+      "text": "which contain high levels of potassium. Whereas his HUS had caused a more gradual",
+      "speaker": null,
+      "confidence": -0.10007036209106446
+    },
+    {
+      "start": 4172.34,
+      "end": 4178.5,
+      "text": "destruction of blood cells up until that point, the illness now had taken a potentially lethal turn",
+      "speaker": null,
+      "confidence": -0.10007036209106446
+    },
+    {
+      "start": 4178.5,
+      "end": 4184.34,
+      "text": "with simultaneous bursting of millions of blood cells. As a result of the destruction of",
+      "speaker": null,
+      "confidence": -0.10007036209106446
+    },
+    {
+      "start": 4184.34,
+      "end": 4189.860000000001,
+      "text": "so many red blood cells all at once, there weren't enough left to sufficiently carry oxygen",
+      "speaker": null,
+      "confidence": -0.10007036209106446
+    },
+    {
+      "start": 4189.860000000001,
+      "end": 4195.9400000000005,
+      "text": "to the vital parts of the body, including the brain. This profound enemia forced the child's",
+      "speaker": null,
+      "confidence": -0.10007036209106446
+    },
+    {
+      "start": 4195.94,
+      "end": 4201.94,
+      "text": "heart to overwork, trying to get too few cells to too many places in the body. Adding to the",
+      "speaker": null,
+      "confidence": -0.11698019504547119
+    },
+    {
+      "start": 4201.94,
+      "end": 4208.58,
+      "text": "crisis was the excessive potassium from the burst cells. Potassium and high levels is extremely",
+      "speaker": null,
+      "confidence": -0.11698019504547119
+    },
+    {
+      "start": 4208.58,
+      "end": 4214.419999999999,
+      "text": "toxic to the heart. The child suddenly went into cardiac arrest on the operating room table,",
+      "speaker": null,
+      "confidence": -0.11698019504547119
+    },
+    {
+      "start": 4214.419999999999,
+      "end": 4220.98,
+      "text": "and we instantly began cardiopulmonary resuscitation CPR. But we knew this child would very likely",
+      "speaker": null,
+      "confidence": -0.11698019504547119
+    },
+    {
+      "start": 4220.98,
+      "end": 4228.0199999999995,
+      "text": "die, unless we did something dramatic, immediately to save his heart and brain. There was only",
+      "speaker": null,
+      "confidence": -0.15695022452961316
+    },
+    {
+      "start": 4228.0199999999995,
+      "end": 4234.179999999999,
+      "text": "one something that might work, an invasive and potentially dangerous technique called",
+      "speaker": null,
+      "confidence": -0.15695022452961316
+    },
+    {
+      "start": 4234.179999999999,
+      "end": 4241.78,
+      "text": "extra-corporial membrane oxygenation, or ECMO. ECMO does for the heart and lungs what dialysis",
+      "speaker": null,
+      "confidence": -0.15695022452961316
+    },
+    {
+      "start": 4241.78,
+      "end": 4247.54,
+      "text": "does for the kidneys. It ciphons all the blood from the body into a machine that puts oxygen into",
+      "speaker": null,
+      "confidence": -0.15695022452961316
+    },
+    {
+      "start": 4247.54,
+      "end": 4253.14,
+      "text": "the blood and removes carbon dioxide, as a normally functioning heart and the lungs do with each",
+      "speaker": null,
+      "confidence": -0.08088300493028429
+    },
+    {
+      "start": 4253.14,
+      "end": 4259.06,
+      "text": "breath we take. This child's failed heart was unable to get sufficient blood to his lungs,",
+      "speaker": null,
+      "confidence": -0.08088300493028429
+    },
+    {
+      "start": 4259.06,
+      "end": 4265.62,
+      "text": "and ECMO was our only option. While the team was still performing CPR, I ran out to find the",
+      "speaker": null,
+      "confidence": -0.08088300493028429
+    },
+    {
+      "start": 4265.62,
+      "end": 4272.1,
+      "text": "parents and explain as quickly and completely as I could, how our plans for a routine dialysis catheter",
+      "speaker": null,
+      "confidence": -0.08088300493028429
+    },
+    {
+      "start": 4272.1,
+      "end": 4278.660000000001,
+      "text": "insertion had changed, to an emergent life-saving and high-risk ECMO procedure. I caution the",
+      "speaker": null,
+      "confidence": -0.10881073103038542
+    },
+    {
+      "start": 4278.660000000001,
+      "end": 4283.700000000001,
+      "text": "voice parents that ECMO itself can cause brain damage because of the removal and replacement of",
+      "speaker": null,
+      "confidence": -0.10881073103038542
+    },
+    {
+      "start": 4283.700000000001,
+      "end": 4288.900000000001,
+      "text": "the child's entire blood pool. The blood thinners required to keep the blood flowing smoothly through",
+      "speaker": null,
+      "confidence": -0.10881073103038542
+    },
+    {
+      "start": 4288.900000000001,
+      "end": 4294.18,
+      "text": "the machine, and the potential disruptions of blood flow to the brain that any step of the procedure",
+      "speaker": null,
+      "confidence": -0.10881073103038542
+    },
+    {
+      "start": 4294.18,
+      "end": 4300.02,
+      "text": "can cause. There are some miracles that seem to occur because the circumstances are just right",
+      "speaker": null,
+      "confidence": -0.10881073103038542
+    },
+    {
+      "start": 4300.1,
+      "end": 4305.540000000001,
+      "text": "for a miracle, a perfect alignment of the stars that allows for an astonishing outcome.",
+      "speaker": null,
+      "confidence": -0.11878493280694036
+    },
+    {
+      "start": 4306.26,
+      "end": 4311.780000000001,
+      "text": "Heart failure as a complication of HUS is very rare and often fatal.",
+      "speaker": null,
+      "confidence": -0.11878493280694036
+    },
+    {
+      "start": 4312.5,
+      "end": 4317.860000000001,
+      "text": "Had this child's massive explosion of red blood cells occurred at home, in an ambulance,",
+      "speaker": null,
+      "confidence": -0.11878493280694036
+    },
+    {
+      "start": 4317.860000000001,
+      "end": 4323.46,
+      "text": "in a small community hospital, or even in a different part of our tertiary care children's hospital,",
+      "speaker": null,
+      "confidence": -0.11878493280694036
+    },
+    {
+      "start": 4323.46,
+      "end": 4329.14,
+      "text": "he would likely have died. Instead, his life-threatening instantaneous deterioration",
+      "speaker": null,
+      "confidence": -0.11878493280694036
+    },
+    {
+      "start": 4329.14,
+      "end": 4334.900000000001,
+      "text": "developed before our eyes, on the operating room table, as we were preparing him for a much more",
+      "speaker": null,
+      "confidence": -0.10790645224707467
+    },
+    {
+      "start": 4334.900000000001,
+      "end": 4341.22,
+      "text": "routine surgical procedure. The ICU team with an ECMO machine was only a few steps away.",
+      "speaker": null,
+      "confidence": -0.10790645224707467
+    },
+    {
+      "start": 4341.780000000001,
+      "end": 4346.18,
+      "text": "The veins into which we were going to have to insert the ECMO catheters had already been",
+      "speaker": null,
+      "confidence": -0.10790645224707467
+    },
+    {
+      "start": 4346.18,
+      "end": 4351.860000000001,
+      "text": "scrubbed with iodine and preparation for the dialysis catheter insertion, and the surgical team",
+      "speaker": null,
+      "confidence": -0.10790645224707467
+    },
+    {
+      "start": 4351.860000000001,
+      "end": 4357.62,
+      "text": "was already in place in the wee early hours of the morning. It was as if this boy's body waited",
+      "speaker": null,
+      "confidence": -0.10790645224707467
+    },
+    {
+      "start": 4357.62,
+      "end": 4364.98,
+      "text": "for the right minute to give out. We finished the procedure at 3am and brought the child to the ICU.",
+      "speaker": null,
+      "confidence": -0.1459677242538304
+    },
+    {
+      "start": 4365.78,
+      "end": 4372.5,
+      "text": "At 6.30am, as my team made rounds, we found him awake and alert, but I was a little concern that he",
+      "speaker": null,
+      "confidence": -0.1459677242538304
+    },
+    {
+      "start": 4372.5,
+      "end": 4378.0199999999995,
+      "text": "might have been somewhat dulled in his responses to my questions. Had his cardiac arrest,",
+      "speaker": null,
+      "confidence": -0.1459677242538304
+    },
+    {
+      "start": 4378.0199999999995,
+      "end": 4385.46,
+      "text": "prolonged CPR, or ECMO caused neurologic damage? At 8.30 that morning, I found mom at the bedside",
+      "speaker": null,
+      "confidence": -0.1459677242538304
+    },
+    {
+      "start": 4385.54,
+      "end": 4390.58,
+      "text": "and asked her what she thought of his condition, specifically his speech thought processes,",
+      "speaker": null,
+      "confidence": -0.09742213833716608
+    },
+    {
+      "start": 4390.58,
+      "end": 4396.02,
+      "text": "level of awareness, etc. She couldn't figure out what I was concerned about. He's perfect,",
+      "speaker": null,
+      "confidence": -0.09742213833716608
+    },
+    {
+      "start": 4396.02,
+      "end": 4402.1,
+      "text": "she said. Completely normal. Never was a rocket scientist, never will be, but he's exactly who",
+      "speaker": null,
+      "confidence": -0.09742213833716608
+    },
+    {
+      "start": 4402.1,
+      "end": 4409.78,
+      "text": "he was before. My boy, the love of my life. With a big hug and tears in both of our eyes,",
+      "speaker": null,
+      "confidence": -0.09742213833716608
+    },
+    {
+      "start": 4409.78,
+      "end": 4416.34,
+      "text": "she said, thank you, Dr. Glick, and thank your team. Bless you. She and I couldn't have been",
+      "speaker": null,
+      "confidence": -0.18231688970806956
+    },
+    {
+      "start": 4416.34,
+      "end": 4424.58,
+      "text": "more grateful for the miracle of this boy's extraordinary timing. Data event April 2015.",
+      "speaker": null,
+      "confidence": -0.18231688970806956
+    },
+    {
+      "start": 4425.54,
+      "end": 4433.219999999999,
+      "text": "Right where she needed to be, Matthew Old MD. As a head and neck cancer surgeon,",
+      "speaker": null,
+      "confidence": -0.18231688970806956
+    },
+    {
+      "start": 4433.219999999999,
+      "end": 4437.46,
+      "text": "my patients are typically referred to me by physicians of many different specialties.",
+      "speaker": null,
+      "confidence": -0.18231688970806956
+    },
+    {
+      "start": 4438.02,
+      "end": 4443.3,
+      "text": "Patients don't typically seek me out on their own. One day, however, a young woman working",
+      "speaker": null,
+      "confidence": -0.11641310801548241
+    },
+    {
+      "start": 4443.3,
+      "end": 4448.18,
+      "text": "at our cancer hospital stopped me in the hallway and asked me for my opinion about her symptoms.",
+      "speaker": null,
+      "confidence": -0.11641310801548241
+    },
+    {
+      "start": 4448.82,
+      "end": 4455.06,
+      "text": "This self-referral could not have been more appropriate or timely, and it may well have saved her life.",
+      "speaker": null,
+      "confidence": -0.11641310801548241
+    },
+    {
+      "start": 4456.42,
+      "end": 4461.7,
+      "text": "Ellie was a college freshman in turning at our cancer center. Her position was not initially",
+      "speaker": null,
+      "confidence": -0.11641310801548241
+    },
+    {
+      "start": 4461.7,
+      "end": 4467.22,
+      "text": "supposed to be on our surgery floor, but just before starting her job, she was reassigned there.",
+      "speaker": null,
+      "confidence": -0.11641310801548241
+    },
+    {
+      "start": 4467.7,
+      "end": 4472.1,
+      "text": "I had spoken with Ellie many times on the phone through her work as a liaison with the",
+      "speaker": null,
+      "confidence": -0.13719655990600585
+    },
+    {
+      "start": 4472.1,
+      "end": 4476.26,
+      "text": "families of our patients, but I had never before met her face to face.",
+      "speaker": null,
+      "confidence": -0.13719655990600585
+    },
+    {
+      "start": 4477.3,
+      "end": 4481.7,
+      "text": "Ellie told me an incredible story of symptoms lasting more than five years.",
+      "speaker": null,
+      "confidence": -0.13719655990600585
+    },
+    {
+      "start": 4482.18,
+      "end": 4488.58,
+      "text": "Dizziness, lightheadedness, intermittent face swelling, and periods of vision and hearing blackouts.",
+      "speaker": null,
+      "confidence": -0.13719655990600585
+    },
+    {
+      "start": 4489.3,
+      "end": 4494.9,
+      "text": "She saw numerous doctors over that long period of time, each with a different but reassuring theory",
+      "speaker": null,
+      "confidence": -0.13719655990600585
+    },
+    {
+      "start": 4494.9,
+      "end": 4501.86,
+      "text": "about what was causing her symptoms. Iron deficiency, hormone changes, anxiety, recurring upper",
+      "speaker": null,
+      "confidence": -0.11708593929515165
+    },
+    {
+      "start": 4501.86,
+      "end": 4508.9,
+      "text": "respiratory infections, and chronic tonsillitis. She received antibiotics, iron pills, and steroids",
+      "speaker": null,
+      "confidence": -0.11708593929515165
+    },
+    {
+      "start": 4508.9,
+      "end": 4514.82,
+      "text": "to treat a variety of possible ailments suggested by the doctors. She even had her tonsils taken out.",
+      "speaker": null,
+      "confidence": -0.11708593929515165
+    },
+    {
+      "start": 4515.54,
+      "end": 4521.379999999999,
+      "text": "Nothing helped. She had to give up high school basketball because it made the symptoms worse,",
+      "speaker": null,
+      "confidence": -0.11708593929515165
+    },
+    {
+      "start": 4521.46,
+      "end": 4527.06,
+      "text": "but then they began occurring during normal daily activities as well. She would fall asleep with her",
+      "speaker": null,
+      "confidence": -0.1143706738948822
+    },
+    {
+      "start": 4527.06,
+      "end": 4533.86,
+      "text": "head to the side and wake up with stroke-like symptoms, imbalance, dizziness, nausea, and weakness.",
+      "speaker": null,
+      "confidence": -0.1143706738948822
+    },
+    {
+      "start": 4534.74,
+      "end": 4539.54,
+      "text": "She told me she suspected something bad was happening, and then was sure of it when she felt",
+      "speaker": null,
+      "confidence": -0.1143706738948822
+    },
+    {
+      "start": 4539.54,
+      "end": 4546.34,
+      "text": "a lump in her neck. When I examined Ellie's mouth, I was very disturbed to find that the back of her",
+      "speaker": null,
+      "confidence": -0.1143706738948822
+    },
+    {
+      "start": 4546.34,
+      "end": 4552.18,
+      "text": "throat wasn't symmetric. The tissues on one side of her throat were displaced off to the side",
+      "speaker": null,
+      "confidence": -0.15013405649285566
+    },
+    {
+      "start": 4552.18,
+      "end": 4559.06,
+      "text": "and bulging into her neck space. I ordered a cat scan, a special kind of x-ray, and what we saw",
+      "speaker": null,
+      "confidence": -0.15013405649285566
+    },
+    {
+      "start": 4559.06,
+      "end": 4566.1,
+      "text": "floor does. A large baseball-sized tumor at the base of her skull was totally surrounding her",
+      "speaker": null,
+      "confidence": -0.15013405649285566
+    },
+    {
+      "start": 4566.1,
+      "end": 4572.58,
+      "text": "right-carotid artery. One nerve to her tongue and voice box was already compromised by the tumor",
+      "speaker": null,
+      "confidence": -0.15013405649285566
+    },
+    {
+      "start": 4572.66,
+      "end": 4579.14,
+      "text": "paralyzing half of her tongue and one of her vocal cords. Carotid arteries, one on each side of the neck,",
+      "speaker": null,
+      "confidence": -0.10815729554166499
+    },
+    {
+      "start": 4579.14,
+      "end": 4585.7,
+      "text": "provide the major source of blood and therefore oxygen to our brains. Ellie's tumor was so large.",
+      "speaker": null,
+      "confidence": -0.10815729554166499
+    },
+    {
+      "start": 4585.7,
+      "end": 4590.98,
+      "text": "It was not only stealing blood from her carotid artery, but also compressing the artery itself.",
+      "speaker": null,
+      "confidence": -0.10815729554166499
+    },
+    {
+      "start": 4591.94,
+      "end": 4597.0599999999995,
+      "text": "Through a series of scans, I determined the tumor was cutting off the blood flow to her brain,",
+      "speaker": null,
+      "confidence": -0.10815729554166499
+    },
+    {
+      "start": 4597.14,
+      "end": 4603.22,
+      "text": "causing all of her symptoms for the past several years. If it continued to grow, she would almost",
+      "speaker": null,
+      "confidence": -0.08390774499802363
+    },
+    {
+      "start": 4603.22,
+      "end": 4609.22,
+      "text": "certainly have a stroke and possibly lose her life. When I informed Ellie about the tumor,",
+      "speaker": null,
+      "confidence": -0.08390774499802363
+    },
+    {
+      "start": 4609.22,
+      "end": 4613.46,
+      "text": "she said she was relieved, she had an answer to everything she was experiencing,",
+      "speaker": null,
+      "confidence": -0.08390774499802363
+    },
+    {
+      "start": 4613.46,
+      "end": 4619.620000000001,
+      "text": "and that she was not crazy and didn't have an anxiety disorder. On the other hand, her family",
+      "speaker": null,
+      "confidence": -0.08390774499802363
+    },
+    {
+      "start": 4619.620000000001,
+      "end": 4625.3,
+      "text": "was devastated, learning that suddenly her life was in a precarious balance, particularly with",
+      "speaker": null,
+      "confidence": -0.08390774499802363
+    },
+    {
+      "start": 4625.3,
+      "end": 4632.18,
+      "text": "what she was about to face. Our team concluded the tumor had to be removed, but the surgery we",
+      "speaker": null,
+      "confidence": -0.08058368783248099
+    },
+    {
+      "start": 4632.18,
+      "end": 4638.42,
+      "text": "would need to perform was very complicated and risky and could itself cause a stroke. To make",
+      "speaker": null,
+      "confidence": -0.08058368783248099
+    },
+    {
+      "start": 4638.42,
+      "end": 4643.860000000001,
+      "text": "matters worse, it was not only the carotid artery that was at risk due to the tumor, the nerves",
+      "speaker": null,
+      "confidence": -0.08058368783248099
+    },
+    {
+      "start": 4643.860000000001,
+      "end": 4650.5,
+      "text": "controlling her face, tongue, throat, and voice box were also at risk due to the location of the tumor.",
+      "speaker": null,
+      "confidence": -0.08058368783248099
+    },
+    {
+      "start": 4651.38,
+      "end": 4656.9,
+      "text": "These are rare surgeries, but I had training in them and had performed them previously,",
+      "speaker": null,
+      "confidence": -0.0874866796343514
+    },
+    {
+      "start": 4656.9,
+      "end": 4663.86,
+      "text": "so I was confident and optimistic. However, due to the high stakes and severity of her symptoms,",
+      "speaker": null,
+      "confidence": -0.0874866796343514
+    },
+    {
+      "start": 4663.86,
+      "end": 4670.02,
+      "text": "it was nerve-wracking and stressful for all of us. What ensued next is among the finest examples",
+      "speaker": null,
+      "confidence": -0.0874866796343514
+    },
+    {
+      "start": 4670.02,
+      "end": 4675.78,
+      "text": "of collaborative surgery I have ever been privileged to be a part of. It took 17 hours for our",
+      "speaker": null,
+      "confidence": -0.0874866796343514
+    },
+    {
+      "start": 4675.86,
+      "end": 4682.0199999999995,
+      "text": "extraordinary team of three different surgeons to dissect, prior part, tease away and finally",
+      "speaker": null,
+      "confidence": -0.12754127897065262
+    },
+    {
+      "start": 4682.0199999999995,
+      "end": 4688.5,
+      "text": "remove the entire tumor from Ellie's neck and base of skull. The surgery was harrowing,",
+      "speaker": null,
+      "confidence": -0.12754127897065262
+    },
+    {
+      "start": 4688.5,
+      "end": 4694.5,
+      "text": "if we tilted her head to one side or the other, her vital signs would change, blood pressure and",
+      "speaker": null,
+      "confidence": -0.12754127897065262
+    },
+    {
+      "start": 4694.5,
+      "end": 4699.78,
+      "text": "pulse would drop, because we were altering the blood flow to her brain through her severely narrowed",
+      "speaker": null,
+      "confidence": -0.12754127897065262
+    },
+    {
+      "start": 4700.099999999999,
+      "end": 4705.7,
+      "text": "carotid artery. During the procedure we realized we couldn't save the nerves to her vocal cords",
+      "speaker": null,
+      "confidence": -0.16384044815512264
+    },
+    {
+      "start": 4705.7,
+      "end": 4713.46,
+      "text": "and tongue. We successfully preserved her hearing and the nerves to her face. We hope you enjoyed this",
+      "speaker": null,
+      "confidence": -0.16384044815512264
+    },
+    {
+      "start": 4713.46,
+      "end": 4719.3,
+      "text": "preview. To continue listening to this audiobook on Google Playbooks, use the link in the video description.",
+      "speaker": null,
+      "confidence": -0.16384044815512264
+    }
+  ],
+  "language": "en",
+  "duration_sec": 4719.3
+}

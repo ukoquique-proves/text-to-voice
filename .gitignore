@@ -1,0 +1,36 @@
+# Generated audio output
+output/
+
+# Audio files (large files)
+*.mp3
+*.wav
+*.m4a
+*.aac
+
+# Backup directories
+backup_originals/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak

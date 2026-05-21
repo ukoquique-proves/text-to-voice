@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-to-voice"
+version = "1.0.0"
+description = "Convert documents to speech audio using Edge TTS"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "edge-tts>=6.1.0",
+]
+
+[project.scripts]
+text-to-voice = "text_to_voice.presentation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
